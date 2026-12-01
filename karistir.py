@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Videoya seslendirme + fon müziği ekler (müzik konuşma altında kısılır).
-Kullanım: karistir.py <video.mp4> <ses.wav|-> <muzik.mp3|-> <cikti.mp4> [muzik_seviyesi=0.30]"""
+Kullanım: karistir.py <video.mp4> <ses.wav|-> <muzik.mp3|-> <cikti.mp4> [muzik_seviyesi=0.38]"""
 import subprocess, sys
 
 def sure(f):
@@ -9,7 +9,7 @@ def sure(f):
 
 def main():
     video, ses, muzik, cikti = sys.argv[1:5]
-    seviye = float(sys.argv[5]) if len(sys.argv) > 5 else 0.30
+    seviye = float(sys.argv[5]) if len(sys.argv) > 5 else 0.38
     vs = sure(video)
     girdi = ["-i", video]
     filtre = []

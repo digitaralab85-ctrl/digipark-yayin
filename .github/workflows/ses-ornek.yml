@@ -17,7 +17,7 @@ on:
         default: "hepsi"
       seviye:
         description: "Müzik seviyesi (0.1–0.6)"
-        default: "0.30"
+        default: "0.38"
 
 permissions:
   contents: write

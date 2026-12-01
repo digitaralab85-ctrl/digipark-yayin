@@ -130,6 +130,47 @@ def yayinla(o):
     return mid, link
 
 
+def hesap_kaydet(simdi):
+    """Günde bir kez takipçi sayısını hesap.json'a yazar (agent anket eşiği için okur)."""
+    try:
+        eski = json.load(open("hesap.json", encoding="utf-8"))
+    except Exception:
+        eski = {}
+    bugun = simdi.strftime("%Y-%m-%d")
+    if eski.get("tarih") == bugun:
+        return
+    try:
+        d = graph("GET", IG_ID, fields="followers_count,media_count")
+    except Exception as e:
+        log(f"Hesap bilgisi alınamadı: {e}")
+        return
+    json.dump({"tarih": bugun, "takipci": d.get("followers_count"), "gonderi": d.get("media_count")},
+              open("hesap.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    log(f"Takipçi: {d.get('followers_count')}")
+
+
+def one_cikan_hatirlat(o):
+    """Hikâye yayınlandıysa 'öne çıkana ekle' hatırlatması için GitHub issue açar."""
+    hedef = o.get("one_cikan")
+    gh = os.environ.get("GITHUB_TOKEN")
+    if not hedef or not gh:
+        return
+    govde = json.dumps({
+        "title": f"📌 Öne çıkana ekle: {hedef} ({o['tarih']} {o['saat']} hikâyesi)",
+        "body": (f"Az önce yayınlanan hikâyeyi **{hedef}** öne çıkanına ekleyin.\n\n"
+                 "Instagram → profil → hikâye halkası → hikâyeyi açın → sağ altta **Öne çıkar** → "
+                 f"**{hedef}**.\n\nHikâye 24 saat sonra kaybolur; bu süre içinde ekleyin. "
+                 "Ekledikten sonra bu kaydı kapatın (Close issue)."),
+    }).encode()
+    try:
+        istek("POST", f"https://api.github.com/repos/{DEPO}/issues", data=govde, headers={
+            "Authorization": f"Bearer {gh}", "Accept": "application/vnd.github+json",
+            "Content-Type": "application/json"})
+        log("   Öne çıkan hatırlatması açıldı.")
+    except Exception as e:
+        log(f"   Hatırlatma açılamadı: {e}")
+
+
 def main():
     if not KURU and (not TOKEN or not IG_ID):
         sys.exit("IG_TOKEN / IG_ID eksik")
@@ -137,6 +178,8 @@ def main():
              if os.environ.get("SIMDI") else datetime.now(IST))
     with open("takvim.json", encoding="utf-8") as f:
         takvim = json.load(f)
+    if not KURU:
+        hesap_kaydet(simdi)
 
     adaylar = []
     for o in takvim["ogeler"]:
@@ -182,6 +225,8 @@ def main():
             o["link"] = link
             o["yayin_zamani"] = datetime.now(IST).strftime("%Y-%m-%d %H:%M")
             log(f"   YAYINLANDI {mid} {link}")
+            if o["tur"] == "STORIES":
+                one_cikan_hatirlat(o)
         except Exception as e:
             o["durum"] = "hata"
             o["hata"] = str(e)[:500]

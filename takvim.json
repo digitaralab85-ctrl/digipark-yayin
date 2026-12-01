@@ -58,7 +58,8 @@
       "dosyalar": [
         "2026-11-30_2026-12-06/2026-12-01_hikaye_2_biliyor-muydunuz.jpg"
       ],
-      "durum": "onayli"
+      "durum": "onayli",
+      "one_cikan": "Atölye"
     },
     {
       "id": "2026-12-02-reel",
@@ -85,7 +86,8 @@
       "dosyalar": [
         "2026-11-30_2026-12-06/2026-12-03_hikaye_1_yeni-ozellik.jpg"
       ],
-      "durum": "onayli"
+      "durum": "onayli",
+      "one_cikan": "Yenilikler"
     },
     {
       "id": "2026-12-03-reel",
@@ -157,7 +159,8 @@
       "dosyalar": [
         "2026-11-30_2026-12-06/2026-12-06_hikaye_1_yeni-ozellik.jpg"
       ],
-      "durum": "onayli"
+      "durum": "onayli",
+      "one_cikan": "Yenilikler"
     },
     {
       "id": "2026-12-06-reel",

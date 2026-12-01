@@ -1,0 +1,47 @@
+name: Reels'i seslendir
+
+# takvim.json'daki "seslendirme" alanı olan Reels için sesli + müzikli video üretir.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [takvim.json]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-yayin
+  cancel-in-progress: false
+
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          ref: medya
+          path: medya-dal
+      - name: Kurulum
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Seslendir
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 sesli_hazirla.py
+      - name: Kaydet
+        run: |
+          set -e
+          git config --global user.name "digipark-yayin-bot"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cd medya-dal
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A && git commit -q -m "Sesli Reels" && git push -q origin HEAD:medya
+          fi
+          cd ..
+          if ! git diff --quiet takvim.json; then
+            git add takvim.json && git commit -q -m "Sesli Reels takvime işlendi"
+            git pull -q --rebase origin main && git push -q origin HEAD:main
+          fi

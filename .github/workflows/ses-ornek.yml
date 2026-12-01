@@ -1,4 +1,4 @@
-name: Ses örneği (Piper)
+name: Ses örneği (Gemini TTS)
 
 on:
   workflow_dispatch:
@@ -9,6 +9,9 @@ on:
       metin:
         description: "Seslendirme metni"
         default: "Velinin kaydı nerede? DigiPark'ta iki harf yazın; çocuk, veli ya da kart hemen bulunsun. On gün ücretsiz deneyin."
+      sesler:
+        description: "Boşlukla ayrılmış ses adları"
+        default: "Kore Aoede Charon"
 
 permissions:
   contents: write
@@ -17,42 +20,38 @@ jobs:
   ses:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
+      - uses: actions/checkout@v4
       - name: Kurulum
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-          pip install -q piper-tts==1.2.0
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: Seslendir
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           VIDEO: ${{ inputs.video }}
           METIN: ${{ inputs.metin }}
+          SESLER: ${{ inputs.sesler }}
         run: |
           set -euo pipefail
-          mkdir -p out && cd out
-          curl -sSL -o video.mp4 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/medya/${VIDEO}"
-          VSURE=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video.mp4)
-          HF=https://huggingface.co/rhasspy/piper-voices/resolve/main/tr/tr_TR
-          for ses in dfki/medium fahrettin/medium fettah/medium; do
-            ad="tr_TR-${ses%%/*}-${ses##*/}"
-            curl -sSLf -o "$ad.onnx" "$HF/$ses/$ad.onnx" && curl -sSLf -o "$ad.onnx.json" "$HF/$ses/$ad.onnx.json" || { echo "::warning::$ad yok"; continue; }
-            echo "$METIN" | piper --model "$ad.onnx" --output_file "$ad.wav"
-            SSURE=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$ad.wav")
-            # ses videoya sığmazsa hafifçe hızlandır (en çok %20)
-            TEMPO=$(python3 -c "v=$VSURE-0.6;s=$SSURE;print(f'{min(max(s/v,1.0),1.2):.3f}')")
-            echo "$ad: ses ${SSURE}s, video ${VSURE}s, tempo ${TEMPO}"
-            ffmpeg -v error -y -i video.mp4 -i "$ad.wav" -filter_complex \
+          mkdir -p out
+          curl -sSL -o /tmp/video.mp4 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/medya/${VIDEO}"
+          VSURE=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/video.mp4)
+          ilk=1
+          for ses in $SESLER; do
+            [ $ilk = 1 ] || sleep 25   # ücretsiz katman dakika sınırı
+            ilk=0
+            python3 seslendir.py "$ses" "/tmp/$ses.wav" "$METIN"
+            SSURE=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "/tmp/$ses.wav")
+            TEMPO=$(python3 -c "v=$VSURE-0.6;s=$SSURE;print(f'{min(max(s/v,1.0),1.25):.3f}')")
+            echo "$ses: ses ${SSURE}s, video ${VSURE}s, tempo ${TEMPO}"
+            ffmpeg -v error -y -i /tmp/video.mp4 -i "/tmp/$ses.wav" -filter_complex \
               "[1:a]atempo=${TEMPO},adelay=300|300,loudnorm=I=-14:TP=-1.5,apad[a]" \
-              -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k -ar 44100 -shortest "ornek_${ad}.mp4"
+              -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k -ar 44100 -shortest "out/ornek_${ses}.mp4"
           done
-          rm -f video.mp4 *.onnx *.onnx.json
-          ls -la
+          ls -la out
       - name: ornek-ses dalına koy
         run: |
           cd out
           git init -q -b ornek-ses
           git config user.name "digipark-yayin-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A && git commit -q -m "Piper ses örnekleri"
+          git add -A && git commit -q -m "Gemini TTS ses örnekleri"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ornek-ses

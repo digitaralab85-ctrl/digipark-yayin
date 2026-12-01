@@ -1,0 +1,52 @@
+name: Instagram yayını
+
+on:
+  schedule:
+    # Her 30 dakikada bir, İstanbul 08:00–21:30 (UTC 05:00–18:30). GitHub cron 5–15 dk gecikebilir.
+    - cron: "*/30 5-18 * * *"
+  workflow_dispatch:
+    inputs:
+      sadece_id:
+        description: "Yalnızca bu öğeyi yayınla (takvim.json id). Boş = zamanı gelenler."
+        required: false
+        default: ""
+      kuru_calisma:
+        description: "Kuru çalışma: hiçbir şey yayınlama, sadece kontrol et"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-yayin
+  cancel-in-progress: false
+
+jobs:
+  yayin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Zamanı gelenleri yayınla
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_ID: ${{ secrets.IG_ID }}
+          SADECE_ID: ${{ inputs.sadece_id }}
+          KURU_CALISMA: ${{ inputs.kuru_calisma && '1' || '' }}
+        run: python3 yayinla.py
+
+      - name: Takvimi güncelle
+        if: always()
+        run: |
+          if ! git diff --quiet takvim.json; then
+            git config user.name "digipark-yayin-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add takvim.json
+            git commit -m "Yayın durumu güncellendi [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

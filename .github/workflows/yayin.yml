@@ -2,8 +2,8 @@ name: Instagram yayını
 
 on:
   schedule:
-    # Her 30 dakikada bir, İstanbul 08:00–21:30 (UTC 05:00–18:30). GitHub cron 5–15 dk gecikebilir.
-    - cron: "*/30 5-18 * * *"
+    # Her 15 dakikada bir (07,22,37,52. dakikalar; GitHub saat başı/buçukta yoğun olduğu için kaydırıldı), İstanbul 08:07–21:52.
+    - cron: "7,22,37,52 5-18 * * *"
   workflow_dispatch:
     inputs:
       sadece_id:

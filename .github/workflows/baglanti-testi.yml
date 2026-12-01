@@ -1,0 +1,33 @@
+name: Bağlantı testi (yalnızca okuma)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Instagram hesabını oku
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_ID: ${{ secrets.IG_ID }}
+        run: |
+          set -u
+          if [ -z "${IG_TOKEN}" ] || [ -z "${IG_ID}" ]; then
+            echo "::error::IG_TOKEN veya IG_ID secret'ı eksik."
+            exit 1
+          fi
+          ok=0
+          for host in graph.facebook.com graph.instagram.com; do
+            echo "--- ${host} deneniyor"
+            body=$(curl -sS -G "https://${host}/${IG_ID}" \
+              --data-urlencode "fields=username,name,followers_count,media_count" \
+              --data-urlencode "access_token=${IG_TOKEN}")
+            echo "${body}"
+            if echo "${body}" | grep -q '"username"'; then
+              echo "::notice::Bağlantı çalışıyor (${host})."
+              ok=1
+              break
+            fi
+          done
+          [ "${ok}" = 1 ] || { echo "::error::Token iki uç noktada da çalışmadı."; exit 1; }

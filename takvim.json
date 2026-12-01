@@ -3,18 +3,6 @@
   "paket": "DigiPark_Instagram_2026-11-30_2026-12-06",
   "ogeler": [
     {
-      "id": "2026-11-30-reel",
-      "tarih": "2026-11-30",
-      "saat": "13:30",
-      "tur": "REELS",
-      "dosyalar": [
-        "2026-11-30_2026-12-06/2026-11-30_Pzt_Reel-R1_Hizli-arama.mp4"
-      ],
-      "kapak": "2026-11-30_2026-12-06/2026-11-30_Pzt_Reel-R1_Hizli-arama_kapak.jpg",
-      "aciklama": "Velinin kaydı nerede? 🔎\n\nKapıda veli bekliyor, siz defterde sayfa çeviriyorsunuz…\nDigiPark'ta ekranın üstündeki kutuya çocuğun ya da velinin adından iki harf yazın: öğrenciler, kayıtlı çocuklar ve üyelikler yazdıkça listelenir. Kart kodunu yazmak da yeter.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nEn son bir velinin kaydını bulmak ne kadar sürdü? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #hızlıarama #işletmeyönetimi",
-      "durum": "beklemede"
-    },
-    {
       "id": "2026-12-01-hikaye-1",
       "tarih": "2026-12-01",
       "saat": "09:00",
@@ -22,7 +10,8 @@
       "dosyalar": [
         "2026-11-30_2026-12-06/2026-12-01_hikaye_1_yeni-ozellik.png"
       ],
-      "durum": "beklemede"
+      "durum": "atlandi",
+      "not": "Saati geçti, atlandı"
     },
     {
       "id": "2026-12-01-reel",
@@ -101,6 +90,19 @@
       "kapak": "2026-11-30_2026-12-06/2026-12-04_Cum_Reel-R4_Hatirlatmalar_kapak.jpg",
       "aciklama": "Ders saati, ödeme günü… Hâlâ yapışkan notta mı? ⏰\n\nÖnce: kasanın kenarında notlar, telefonda alarmlar, \"unutma\" diye kendinize attığınız mesajlar.\nDigiPark ile: ders başlamadan bildirim gelir (\"Satranç Kulübü 15 dk sonra başlıyor\"); yoklama alınmadıysa, ödeme günü gelince ve günün rezervasyonları için de hatırlatır. Sabah özeti saatini siz seçersiniz. Masaüstü ve Android uygulamasında uygulama kapalıyken de.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen hafta saatini ya da gününü unuttuğunuz bir iş oldu mu? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #hatırlatma #atölye",
       "durum": "beklemede"
+    },
+    {
+      "id": "2026-12-05-reel",
+      "tarih": "2026-12-05",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-11-30_2026-12-06/2026-11-30_Pzt_Reel-R1_Hizli-arama.mp4"
+      ],
+      "kapak": "2026-11-30_2026-12-06/2026-11-30_Pzt_Reel-R1_Hizli-arama_kapak.jpg",
+      "aciklama": "Velinin kaydı nerede? 🔎\n\nKapıda veli bekliyor, siz defterde sayfa çeviriyorsunuz…\nDigiPark'ta ekranın üstündeki kutuya çocuğun ya da velinin adından iki harf yazın: öğrenciler, kayıtlı çocuklar ve üyelikler yazdıkça listelenir. Kart kodunu yazmak da yeter.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nEn son bir velinin kaydını bulmak ne kadar sürdü? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #hızlıarama #işletmeyönetimi",
+      "durum": "beklemede",
+      "not": "Pazartesi'den Cumartesi'ye kaydırıldı"
     },
     {
       "id": "2026-12-06-hikaye-1",

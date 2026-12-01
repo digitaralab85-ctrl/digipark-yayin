@@ -30,6 +30,24 @@
       "yayin_zamani": "2026-12-01 16:16"
     },
     {
+      "id": "2026-12-01-reel-sesli",
+      "tarih": "2026-12-01",
+      "saat": "18:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-11-30_2026-12-06/2026-12-01_Sal_Reel-R2_Devamsizlik.mp4"
+      ],
+      "kapak": "2026-11-30_2026-12-06/2026-12-01_Sal_Reel-R2_Devamsizlik_kapak.jpg",
+      "aciklama": "Derse üst üste kim gelmedi? 📉\n\nÖğrenci iki haftadır gelmiyor; fark ettiğinizde ay bitmiş oluyor.\n\nDigiPark'ta:\n✅ Son 2 derse gelmeyenler ana ekrandaki Bugün satırında\n✅ Dokunun: \"Veliye yaz\" ya da \"Telafi ver\"\n✅ Bütün öğrenciler ve veliler tek listede; ad, veli ya da telefonla arama\n✅ Sınıfa göre süzme, başka sınıfa taşıma\n✅ Son 3 haftada hiç gelmeyenler gün sonu raporunda\n✅ Telefonda, tablette, bilgisayarda aynı ekran\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nDerse üst üste gelmeyen bir öğrenciyi en son nasıl fark ettiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #atölye #devamsızlık",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "02_background-music.mp3",
+        "metin": "Derse üst üste kim gelmedi? Fark ettiğinizde ay bitmiş oluyor. DigiPark'ta son iki derse gelmeyenler sabah ekranında. Tek dokunuşla veliye yazın ya da telafi verin. Telefonda, tablette, bilgisayarda aynı ekran. On gün ücretsiz deneyin."
+      },
+      "not": "Sessiz yayınlanan Reel'in yerine; eskisi arşivlenecek, sonra elle yayınlanacak"
+    },
+    {
       "id": "2026-12-01-hikaye-2",
       "tarih": "2026-12-01",
       "saat": "20:30",

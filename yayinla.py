@@ -157,7 +157,7 @@ def one_cikan_hatirlat(o):
         return
     govde = json.dumps({
         "title": f"📌 Öne çıkana ekle: {hedef} ({o['tarih']} {o['saat']} hikâyesi)",
-        "body": (f"Az önce yayınlanan hikâyeyi **{hedef}** öne çıkanına ekleyin.\n\n"
+        "body": (f"@{DEPO.split('/')[0]} Az önce yayınlanan hikâyeyi **{hedef}** öne çıkanına ekleyin.\n\n"
                  "Instagram → profil → hikâye halkası → hikâyeyi açın → sağ altta **Öne çıkar** → "
                  f"**{hedef}**.\n\nHikâye 24 saat sonra kaybolur; bu süre içinde ekleyin. "
                  "Ekledikten sonra bu kaydı kapatın (Close issue)."),

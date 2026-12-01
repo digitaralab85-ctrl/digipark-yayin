@@ -1,4 +1,4 @@
-name: Ses örneği (Gemini TTS)
+name: Ses örneği (Gemini TTS + müzik)
 
 on:
   workflow_dispatch:
@@ -9,9 +9,15 @@ on:
       metin:
         description: "Seslendirme metni"
         default: "Velinin kaydı nerede? DigiPark'ta iki harf yazın; çocuk, veli ya da kart hemen bulunsun. On gün ücretsiz deneyin."
-      sesler:
-        description: "Boşlukla ayrılmış ses adları"
-        default: "Kore Aoede Charon"
+      ses:
+        description: "Ses adı (Kore, Charon...)"
+        default: "Kore"
+      muzikler:
+        description: "muzik/ içindeki dosyalar (boşlukla) ya da 'hepsi'"
+        default: "hepsi"
+      seviye:
+        description: "Müzik seviyesi (0.1–0.6)"
+        default: "0.30"
 
 permissions:
   contents: write
@@ -23,29 +29,24 @@ jobs:
       - uses: actions/checkout@v4
       - name: Kurulum
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-      - name: Seslendir
+      - name: Seslendir ve karıştır
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           VIDEO: ${{ inputs.video }}
           METIN: ${{ inputs.metin }}
-          SESLER: ${{ inputs.sesler }}
+          SES: ${{ inputs.ses }}
+          MUZIKLER: ${{ inputs.muzikler }}
+          SEVIYE: ${{ inputs.seviye }}
         run: |
           set -euo pipefail
           mkdir -p out
           curl -sSL -o /tmp/video.mp4 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/medya/${VIDEO}"
-          VSURE=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/video.mp4)
-          ilk=1
-          for ses in $SESLER; do
-            [ $ilk = 1 ] || sleep 25   # ücretsiz katman dakika sınırı
-            ilk=0
-            python3 seslendir.py "$ses" "/tmp/$ses.wav" "$METIN"
-            SSURE=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "/tmp/$ses.wav")
-            TEMPO=$(python3 -c "v=$VSURE-0.6;s=$SSURE;print(f'{min(max(s/v,1.0),1.25):.3f}')")
-            echo "$ses: ses ${SSURE}s, video ${VSURE}s, tempo ${TEMPO}"
-            ffmpeg -v error -y -i /tmp/video.mp4 -i "/tmp/$ses.wav" -filter_complex \
-              "[1:a]atempo=${TEMPO},adelay=300|300,loudnorm=I=-14:TP=-1.5,apad[a]" \
-              -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k -ar 44100 -shortest "out/ornek_${ses}.mp4"
+          python3 seslendir.py "$SES" /tmp/ses.wav "$METIN"
+          [ "$MUZIKLER" = "hepsi" ] && MUZIKLER=$(cd muzik && ls *.mp3)
+          for m in $MUZIKLER; do
+            python3 karistir.py /tmp/video.mp4 /tmp/ses.wav "muzik/$m" "out/ornek_${SES}_${m%.mp3}.mp4" "$SEVIYE"
           done
+          python3 karistir.py /tmp/video.mp4 /tmp/ses.wav - "out/ornek_${SES}_muziksiz.mp4"
           ls -la out
       - name: ornek-ses dalına koy
         run: |
@@ -53,5 +54,5 @@ jobs:
           git init -q -b ornek-ses
           git config user.name "digipark-yayin-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A && git commit -q -m "Gemini TTS ses örnekleri"
+          git add -A && git commit -q -m "Ses + müzik örnekleri"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ornek-ses

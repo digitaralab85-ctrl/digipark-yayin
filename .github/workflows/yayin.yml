@@ -52,3 +52,12 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+
+      - name: Hata bildirimi
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create -R "${{ github.repository }}" \
+            --title "⚠️ Yayın hatası ($(TZ=Europe/Istanbul date '+%d.%m %H:%M'))" \
+            --body "@${{ github.repository_owner }} Bir yayın Instagram'a gönderilemedi. Sistem yükleme hatalarını sonraki kontrollerde 3 kez daha dener; yine olmazsa Claude'a bu kaydın linkini gönderin. Ayrıntı: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

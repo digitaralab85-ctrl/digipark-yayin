@@ -74,12 +74,13 @@
       ],
       "kapak": "2026-11-30_2026-12-06/2026-12-02_Car_Reel-R3_Yilbasi-etkinligi_kapak.jpg",
       "aciklama": "Yılbaşı haftası etkinliği: 4 adımda planlayın 🎄\n\n1) Tarihi şimdiden duyurun: etkinlik gününü bugünden paylaşın; veliler Aralık takvimini erken dolduruyor.\n2) Tek tema, basit bir akış: kostüm, kurabiye süsleme, kar tanesi atölyesi… 60–90 dakikalık tek program yeter.\n3) Kontenjan koyun, ön kaydı önceden alın: kişi sınırı ve kapora baştan net olsun; kapıda sürpriz kalabalık yaşamayın.\n4) Fotoğraf köşesi hazırlayın: veliler paylaşır, yeni ailelere ulaşırsınız. Paylaşmadan önce velinin iznini alın.\n\nKaydedin, Aralık'ta işinize yarar 🔖\n\nGeçen yılbaşı haftasında parkınızda özel bir etkinlik yaptınız mı? Yorumlara yazın 👇\n\nDemo isteyenler yoruma DEMO yazabilir 🎈\n\n#oyunparkı #softplay #çocukkafe #yılbaşı #işletmeipuçları",
-      "durum": "onayli",
+      "durum": "hata",
       "seslendirme": {
         "ses": "Kore",
         "muzik": "05_soft-jazz-ingenuity.mp3",
         "metin": "Yılbaşı haftası etkinliği için dört adım. Tarihi şimdiden duyurun. Tek tema, basit bir akış seçin. Kontenjan koyun, ön kaydı önceden alın. Ve bir fotoğraf köşesi hazırlayın. Kaydedin, Aralık'ta işinize yarar."
-      }
+      },
+      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18129727945913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
       "id": "2026-12-03-hikaye-1",

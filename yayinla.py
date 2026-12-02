@@ -89,7 +89,31 @@ def video_yukle(yol, **params):
     return cid
 
 
-def yayinla(o):
+class OnceHata(RuntimeError):
+    """media_publish çağrılmadan önce oluşan hata: tekrar denemek güvenli (çift yayın olmaz)."""
+
+
+def yayinla(o, deneme_sayisi=3):
+    son = None
+    for d in range(deneme_sayisi):
+        try:
+            cid = konteyner_hazirla(o)
+            break
+        except Exception as e:
+            son = e
+            log(f"   Deneme {d+1}/{deneme_sayisi} başarısız: {str(e)[:300]}")
+            time.sleep(30)
+    else:
+        raise OnceHata(str(son))
+    mid = graph("POST", f"{IG_ID}/media_publish", creation_id=cid)["id"]
+    try:
+        link = graph("GET", mid, fields="permalink").get("permalink", "")
+    except Exception:
+        link = ""
+    return mid, link
+
+
+def konteyner_hazirla(o):
     tur = o["tur"]
     dosyalar = o["dosyalar"]
     aciklama = o.get("aciklama", "")
@@ -122,12 +146,7 @@ def yayinla(o):
     else:
         raise RuntimeError(f"Bilinmeyen tür: {tur}")
     hazir_bekle(cid)
-    mid = graph("POST", f"{IG_ID}/media_publish", creation_id=cid)["id"]
-    try:
-        link = graph("GET", mid, fields="permalink").get("permalink", "")
-    except Exception:
-        link = ""
-    return mid, link
+    return cid
 
 
 def hesap_kaydet(simdi):
@@ -227,10 +246,18 @@ def main():
             log(f"   YAYINLANDI {mid} {link}")
             if o["tur"] == "STORIES":
                 one_cikan_hatirlat(o)
+        except OnceHata as e:
+            o["deneme"] = o.get("deneme", 0) + 1
+            o["hata"] = str(e)[:500]
+            if o["deneme"] >= 3:
+                o["durum"] = "hata"
+            log(f"::error::{o['id']} yayınlanamadı (çalışma {o['deneme']}/3, yayın öncesi; "
+                f"{'bir sonraki kontrolde tekrar denenecek' if o['durum'] != 'hata' else 'vazgeçildi'}): {e}")
+            hata = True
         except Exception as e:
             o["durum"] = "hata"
             o["hata"] = str(e)[:500]
-            log(f"::error::{o['id']} yayınlanamadı: {e}")
+            log(f"::error::{o['id']} yayın sırasında/sonrasında hata (tekrar denenmeyecek): {e}")
             hata = True
         degisti = True
 

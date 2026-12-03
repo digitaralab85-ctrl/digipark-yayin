@@ -94,7 +94,9 @@
         "2026-11-30_2026-12-06/2026-12-03_hikaye_1_yeni-ozellik.jpg"
       ],
       "durum": "onayli",
-      "one_cikan": "Yenilikler"
+      "one_cikan": "Yenilikler",
+      "deneme": 1,
+      "hata": "POST https://graph.facebook.com/17841427411234315/media -> HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"AJuPhvhXudxxCXnvvRscjpz\"}}"
     },
     {
       "id": "2026-12-03-reel",

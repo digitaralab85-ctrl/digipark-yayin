@@ -95,8 +95,7 @@
       ],
       "durum": "onayli",
       "one_cikan": "Yenilikler",
-      "deneme": 2,
-      "hata": "POST https://graph.facebook.com/17841427411234315/media -> HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ASc639MB4edOlaEbPANBB4e\"}}"
+      "onceki_hata": "POST https://graph.facebook.com/17841427411234315/media -> HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ASc639MB4edOlaEbPANBB4e\"}}"
     },
     {
       "id": "2026-12-03-reel",
@@ -188,6 +187,5 @@
         "metin": "Bu hafta DigiPark'ta: iki harfle hızlı arama, derse gelmeyenler sabah ekranında, raporlar tek Excel'de, ders öncesi hatırlatmalar. On gün ücretsiz deneyin."
       }
     }
-  ],
-  "duraklat": "3 Ara 09:20 — Meta 'API access blocked' (code 200, subcode 5258005). Uygulama/hesap kontrol edilene kadar beklemede."
+  ]
 }

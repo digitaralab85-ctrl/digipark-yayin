@@ -197,6 +197,9 @@ def main():
              if os.environ.get("SIMDI") else datetime.now(IST))
     with open("takvim.json", encoding="utf-8") as f:
         takvim = json.load(f)
+    if takvim.get("duraklat") and not SADECE_ID:
+        log(f"Yayın duraklatıldı: {takvim['duraklat']}")
+        return
     if not KURU:
         hesap_kaydet(simdi)
 

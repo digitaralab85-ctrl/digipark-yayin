@@ -93,9 +93,12 @@
       "dosyalar": [
         "2026-11-30_2026-12-06/2026-12-03_hikaye_1_yeni-ozellik.jpg"
       ],
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "one_cikan": "Yenilikler",
-      "onceki_hata": "POST https://graph.facebook.com/17841427411234315/media -> HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ASc639MB4edOlaEbPANBB4e\"}}"
+      "onceki_hata": "POST https://graph.facebook.com/17841427411234315/media -> HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ASc639MB4edOlaEbPANBB4e\"}}",
+      "medya_id": "18048180299681402",
+      "link": "https://www.instagram.com/stories/digipark_app/4043805886551795023",
+      "yayin_zamani": "2026-12-03 09:27"
     },
     {
       "id": "2026-12-03-reel",

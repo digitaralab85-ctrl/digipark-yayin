@@ -333,10 +333,13 @@
         "2026-12-07_2026-12-13/2026-12-09_hikaye_1_yeni-ozellik.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "konu": "Hikâye · 🆕 Yeni özellik – Öğrenciler ve veliler tek listede",
       "one_cikan": "Atölye",
-      "numara": 7
+      "numara": 7,
+      "medya_id": "17881974786567290",
+      "link": "https://www.instagram.com/stories/digipark_app/4048141169774735822",
+      "yayin_zamani": "2026-12-09 09:01"
     },
     {
       "id": "2026-12-09-karusel",

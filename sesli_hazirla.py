@@ -8,7 +8,9 @@ takvim = json.load(open("takvim.json", encoding="utf-8"))
 yapilan = 0
 for o in takvim["ogeler"]:
     s = o.get("seslendirme")
-    if not s or o["tur"] != "REELS" or o.get("durum") in ("yayinlandi", "atlandi"):
+    if not s or o["tur"] != "REELS" or o.get("durum") in ("yayinlandi", "atlandi", "video-bekliyor"):
+        continue
+    if not o.get("dosyalar"):  # Flow Reel: video henüz gelmedi
         continue
     kaynak = o["dosyalar"][0]
     if kaynak.endswith("_sesli.mp4"):

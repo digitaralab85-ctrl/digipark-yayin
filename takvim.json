@@ -1,6 +1,6 @@
 {
   "aciklama": "durum: beklemede | onayli | yayinlandi | hata. Yalnızca 'onayli' öğeler yayınlanır. Saatler İstanbul saati.",
-  "paket": "DigiPark_Instagram_2026-12-07_2026-12-13",
+  "paket": "DigiPark_Instagram_2026-12-14_2026-12-20",
   "ogeler": [
     {
       "id": "2026-12-01-hikaye-1",
@@ -592,6 +592,357 @@
       "medya_id": "18435565909155191",
       "link": "https://www.instagram.com/reel/Dg4qy-jiKjR/",
       "yayin_zamani": "2026-12-13 13:31"
+    },
+    {
+      "id": "2026-12-14-hikaye-1",
+      "tarih": "2026-12-14",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-14_hikaye_1_yeni-ozellik.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Yenilikler",
+      "konu": "Hikâye · 🆕 Yeni özellik – Gün sonu raporu tek ekranda (karusel ön tanıtım)",
+      "numara": 1
+    },
+    {
+      "id": "2026-12-14-karusel",
+      "tarih": "2026-12-14",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-14_Pzt_Karusel_Gun-sonu_01.jpg",
+        "2026-12-14_2026-12-20/2026-12-14_Pzt_Karusel_Gun-sonu_02.jpg",
+        "2026-12-14_2026-12-20/2026-12-14_Pzt_Karusel_Gun-sonu_03.jpg",
+        "2026-12-14_2026-12-20/2026-12-14_Pzt_Karusel_Gun-sonu_04.jpg",
+        "2026-12-14_2026-12-20/2026-12-14_Pzt_Karusel_Gun-sonu_05.jpg"
+      ],
+      "aciklama": "Gün sonunda kasa ile defter tuttu mu? 🧾\n\nIşıklar kapanacak ama önce defter, hesap makinesi, kasa sayımı…\n\nDigiPark'ın Akıllı Gün Sonu raporunda:\n✅ Bugünkü ziyaretçi, geçen haftanın aynı gününe göre\n✅ En yoğun saat ve şu an içeride kaç çocuk olduğu\n✅ Park, kafe, rezervasyon ve sınıf geliri ayrı ayrı\n✅ Kasa özeti: nakit ve kart ayrı\n✅ Geciken ödemeler, gelmeyen öğrenciler, az kalan ürünler\n✅ Bütün raporlar tek Excel dosyasında\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nDün akşam gün sonu hesabını kapatmak kaç dakikanızı aldı? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #günsonu #işletmeyönetimi",
+      "durum": "onayli",
+      "konu": "Karusel: Akıllı gün sonu raporu",
+      "numara": 2
+    },
+    {
+      "id": "2026-12-14-reel",
+      "tarih": "2026-12-14",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-14_Pzt_Reel-R1_Kardes-girisi.mp4"
+      ],
+      "kapak": "2026-12-14_2026-12-20/2026-12-14_Pzt_Reel-R1_Kardes-girisi_kapak.jpg",
+      "aciklama": "Kardeşler birlikte mi geldi? 👧👦\n\nAynı veli, iki çocuk: veli adı, telefon, ücret tipi baştan yazılmasın.\nDigiPark'ta ilk çocuğu yazın, \"Aynı Veliden 2. Çocuk Ekle\"ye dokunun; veli bilgisi hazır gelir, sadece kardeşin adını yazarsınız.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen hafta sonu kardeşlerle gelen ailelerin girişini nasıl yaptınız? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #girişçıkış #işletmeyönetimi",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "03_i-quit.mp3",
+        "metin": "Kardeşler birlikte mi geldi? Veliyi bir kez yazın, ikinci çocuk tek dokunuşla eklenir. On gün ücretsiz deneyin."
+      },
+      "konu": "Reel R1 – Kardeş girişi: Aynı Veliden 2. Çocuk Ekle",
+      "numara": 3
+    },
+    {
+      "id": "2026-12-14-hikaye-2",
+      "tarih": "2026-12-14",
+      "saat": "20:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-14_hikaye_2_biliyor-muydunuz.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Özellikler",
+      "konu": "Hikâye · Biliyor muydunuz? – Bütün raporlar tek Excel dosyasında",
+      "numara": 4
+    },
+    {
+      "id": "2026-12-15-hikaye-1",
+      "tarih": "2026-12-15",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-15_hikaye_1_yeni-ozellik.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Yenilikler",
+      "konu": "Hikâye · 🆕 Yeni özellik – Puan Kulübü: kartı okutun, puan kendiliğinden (ek hizmet; Reel ön tanıtım)",
+      "numara": 5
+    },
+    {
+      "id": "2026-12-15-reel",
+      "tarih": "2026-12-15",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-15_Sal_Reel-R2_Puan-Kulubu.mp4"
+      ],
+      "kapak": "2026-12-14_2026-12-20/2026-12-15_Sal_Reel-R2_Puan-Kulubu_kapak.jpg",
+      "aciklama": "Müdavim çocuklar neden geri gelir? ⭐\n\nBiraz oyun, biraz da \"bir puan daha, hediye benim!\" heyecanı.\n\nDigiPark Puan Kulübü (ek hizmet) ile:\n✅ Her çocuğa QR'lı kart, kartta kişisel bilgi yok\n✅ Derse katılım, kafe harcaması, doğum günü: puan kendiliğinden\n✅ Kampanya günlerinde 2 kat puan\n✅ Hediye kataloğu ve stok takibi\n✅ Veliye WhatsApp'tan hazır puan mesajı\n✅ Telefon ya da tablet kamerası, USB QR okuyucu\n\nℹ️ Puan Kulübü ek hizmettir; 10 günlük ücretsiz denemeye dahil değildir.\n\n🎁 DigiPark'ı 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen ay müdavim bir çocuğa hediye ya da indirim verdiniz mi, bunu nasıl takip ettiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #sadakat #puankulübü",
+      "durum": "onayli",
+      "one_cikan": "Yenilikler",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "05_soft-jazz-ingenuity.mp3",
+        "metin": "Müdavim çocuklar neden geri gelir? Puan Kulübü ek hizmetiyle her çocuğun QR kartı olur. Kartı okutun, puan kendiliğinden yüklensin. Hediye kataloğu, stok takibi ve veliye WhatsApp mesajı hazır. DigiPark'ı on gün ücretsiz deneyin."
+      },
+      "konu": "Reel R2 – 🆕 Puan Kulübü (ek hizmet): QR kart, otomatik puan, hediye kataloğu, veliye mesaj",
+      "numara": 6
+    },
+    {
+      "id": "2026-12-15-hikaye-2",
+      "tarih": "2026-12-15",
+      "saat": "20:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-15_hikaye_2_cta.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "konu": "Hikâye · CTA / slogan – Defter, hesap makinesi? Hepsi tek ekranda + 10 gün",
+      "numara": 7
+    },
+    {
+      "id": "2026-12-16-hikaye-1",
+      "tarih": "2026-12-16",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-16_hikaye_1_yeni-ozellik.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Atölye",
+      "konu": "Hikâye · 🆕 Yeni özellik – Her belgenin kendi numarası var",
+      "numara": 8
+    },
+    {
+      "id": "2026-12-16-karusel",
+      "tarih": "2026-12-16",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-16_Car_Karusel_Katilim-belgeleri_01.jpg",
+        "2026-12-14_2026-12-20/2026-12-16_Car_Karusel_Katilim-belgeleri_02.jpg",
+        "2026-12-14_2026-12-20/2026-12-16_Car_Karusel_Katilim-belgeleri_03.jpg",
+        "2026-12-14_2026-12-20/2026-12-16_Car_Karusel_Katilim-belgeleri_04.jpg",
+        "2026-12-14_2026-12-20/2026-12-16_Car_Karusel_Katilim-belgeleri_05.jpg"
+      ],
+      "aciklama": "Sömestr yaklaşıyor: katılım belgeleri hazır mı? 🎓\n\nDönem bitiyor; her öğrenciye tek tek belge hazırlamak saatler sürer.\n\nDigiPark'ın Katılım belgeleri ekranında:\n✅ 4 şablon: Renkli, Klasik, Modern, Sade (yazıcı dostu)\n✅ Logonuz, işletme adınız, öğretmen adı ve unvanı\n✅ Ders türüne göre hazır değerlendirme cümleleri (en çok 6)\n✅ Her belgeye numara, isterseniz imza\n✅ Tüm sınıfa tek seferde; veliye WhatsApp, PNG ya da PDF\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen dönem sonunda katılım belgelerini hazırlamak ne kadar sürdü? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #atölye #katılımbelgesi",
+      "durum": "onayli",
+      "konu": "Karusel: Katılım belgeleri",
+      "numara": 9
+    },
+    {
+      "id": "2026-12-16-reel",
+      "tarih": "2026-12-16",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-16_Car_Reel-R3_Alerji-bilgisi.mp4"
+      ],
+      "kapak": "2026-12-14_2026-12-20/2026-12-16_Car_Reel-R3_Alerji-bilgisi_kapak.jpg",
+      "aciklama": "Alerji bilgisini sözlü almayın 📝\n\n1) Kayıtta yazılı sorun: formda ayrı bir alan olsun; alerji, kullandığı ilaç, kronik durum.\n2) Veliye imzalatın: sözlü bilgi unutulur, imzalı bilgi kalır; kime ne söylendiği bellidir.\n3) Ekibin göreceği yere koyun: kafedeki ve oyun alanındaki çalışan da bilsin, bilgi yalnız kayıt masasında kalmasın.\n4) Her dönem güncelleyin: veliye kısa bir mesajla sorun, \"değişen bir şey var mı?\"\n\nKaydedin, ekibinizle paylaşın 🔖\n\nKayıt formunuzda şu an alerji ya da sağlık notu için ayrı bir alan var mı? Yorumlara yazın 👇\n\nDemo isteyenler yoruma DEMO yazabilir 🎈\n\n#oyunparkı #softplay #çocukkafe #çocukgüvenliği #işletmeipuçları",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "07_jazzy-lounge-cafe.mp3",
+        "metin": "Alerji bilgisini sözlü almayın. Kayıtta yazılı sorun. Veliye imzalatın. Ekibin göreceği yere koyun. Her dönem güncelleyin. Kaydedin, ekibinizle paylaşın."
+      },
+      "konu": "Reel R3 – Ürünsüz ipucu: alerji bilgisini yazılı almak, 4 adım",
+      "numara": 10
+    },
+    {
+      "id": "2026-12-16-hikaye-2",
+      "tarih": "2026-12-16",
+      "saat": "20:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-16_hikaye_2_biliyor-muydunuz.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Atölye",
+      "konu": "Hikâye · Biliyor muydunuz? – Son 2 derse gelmeyenler Bugün satırında",
+      "numara": 11
+    },
+    {
+      "id": "2026-12-17-hikaye-1",
+      "tarih": "2026-12-17",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-17_hikaye_1_yeni-ozellik.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Yenilikler",
+      "konu": "Hikâye · 🆕 Yeni özellik – Az kalan ürünü stok raporu hatırlatır (Reel ön tanıtım)",
+      "numara": 12
+    },
+    {
+      "id": "2026-12-17-reel",
+      "tarih": "2026-12-17",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-17_Per_Reel-R2_Kafe-adisyonu.mp4"
+      ],
+      "kapak": "2026-12-14_2026-12-20/2026-12-17_Per_Reel-R2_Kafe-adisyonu_kapak.jpg",
+      "aciklama": "Kafe siparişi kâğıtta mı kalıyor? ☕\n\nÇocuk oyunda, veli kafede; sipariş bir kâğıtta, hesap başka yerde…\n\nDigiPark'ta:\n✅ Her aileye açık adisyon: ürünler adet adet\n✅ \"+ Sipariş\" ile ürünü seçin, adisyona eklensin\n✅ Stok raporu: en çok satan, az kalan, tükenen\n✅ Park süresi ve kafe aynı hesapta\n✅ Adisyon geçmişinde Park / Kafe süzme\n✅ Kasada bilgisayar, elinizde telefon\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen hafta sonu kafe siparişlerini nereye not ettiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #kafe #adisyon",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "02_background-music.mp3",
+        "metin": "Kafe siparişi kâğıtta mı kalıyor? DigiPark'ta açık adisyonda kimin ne aldığı belli. Siparişe dokunun, ürünü seçin. Az kalan ürünü stok raporu gösterir. Park ve kafe aynı hesapta. On gün ücretsiz deneyin."
+      },
+      "konu": "Reel R2 – 🆕 Kafe adisyonu ve stok: açık adisyon, + Sipariş, Az kaldı/Tükendi, park + kafe aynı hesapta",
+      "numara": 13
+    },
+    {
+      "id": "2026-12-17-hikaye-2",
+      "tarih": "2026-12-17",
+      "saat": "20:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-17_hikaye_2_biliyor-muydunuz.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Özellikler",
+      "konu": "Hikâye · Biliyor muydunuz? – Kasada bilgisayar, elinizde telefon; kayıtlar birleşir",
+      "numara": 14
+    },
+    {
+      "id": "2026-12-18-hikaye-1",
+      "tarih": "2026-12-18",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-18_hikaye_1_yeni-ozellik.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Atölye",
+      "konu": "Hikâye · 🆕 Yeni özellik – Yoklama bekleyen ders ekranda (Reel ön tanıtım)",
+      "numara": 15
+    },
+    {
+      "id": "2026-12-18-karusel",
+      "tarih": "2026-12-18",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-18_Cum_Karusel_Koyu-tema_01.jpg",
+        "2026-12-14_2026-12-20/2026-12-18_Cum_Karusel_Koyu-tema_02.jpg",
+        "2026-12-14_2026-12-20/2026-12-18_Cum_Karusel_Koyu-tema_03.jpg",
+        "2026-12-14_2026-12-20/2026-12-18_Cum_Karusel_Koyu-tema_04.jpg",
+        "2026-12-14_2026-12-20/2026-12-18_Cum_Karusel_Koyu-tema_05.jpg"
+      ],
+      "aciklama": "Akşam ekrana bakmaktan gözleriniz mi yoruldu? 🌙\n\nDigiPark'ın yeni görünümünde temayı siz seçin:\n✅ Açık, Koyu ya da Otomatik (cihazınızın ayarına uyar)\n✅ Her ekran koyu temada da: giriş, dersler, kafe, raporlar, ödemeler\n✅ Her cihaz ayrı seçebilir: kasada açık, telefonda koyu\n✅ Fiş, katılım belgesi ve QR kart her zaman açık renkte\n✅ Büyük, okunaklı yazı ve düzenli menü\n\nYeri: Ayarlar › Görünüm ve bildirimler\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nParkta kayıtları şu an hangi cihazdan tutuyorsunuz: bilgisayar, tablet, telefon ya da defter? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #koyutema #işletmeyönetimi",
+      "durum": "onayli",
+      "konu": "Karusel: 🆕 Koyu tema ve yeni görünüm",
+      "numara": 16
+    },
+    {
+      "id": "2026-12-18-reel",
+      "tarih": "2026-12-18",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-18_Cum_Reel-R4_Yoklama.mp4"
+      ],
+      "kapak": "2026-12-14_2026-12-20/2026-12-18_Cum_Reel-R4_Yoklama_kapak.jpg",
+      "aciklama": "Yoklama kâğıdı nerede kaldı? 📋\n\nÖnce: ders başlar, kâğıt masada kalır; kim geldi, kim gelmedi sonra hatırlanmaya çalışılır.\nDigiPark ile: Bugünkü dersler ekranında \"Yoklamayı al\"a dokunun; öğrenciler tek listede, gelenler işaretlenir, ödeme durumu da yanında görünür.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen hafta yoklamayı nerede aldınız: kâğıtta, defterde, telefonda? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #atölye #yoklama",
+      "durum": "onayli",
+      "one_cikan": "Atölye",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "04_grace-under-pressure.mp3",
+        "metin": "Yoklama kâğıdı nerede kaldı? DigiPark'ta yoklamayı al'a dokunun, kim geldi hemen işaretlensin. On gün ücretsiz deneyin."
+      },
+      "konu": "Reel R4 – Önce/Sonra: kâğıt yoklama listesi → Yoklamayı al",
+      "numara": 17
+    },
+    {
+      "id": "2026-12-18-hikaye-2",
+      "tarih": "2026-12-18",
+      "saat": "20:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-18_hikaye_2_cta.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "konu": "Hikâye · CTA / slogan – Hafta sonu kalabalığına hazır mısınız? + 10 gün",
+      "numara": 18
+    },
+    {
+      "id": "2026-12-19-hikaye-1",
+      "tarih": "2026-12-19",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-19_hikaye_1_biliyor-muydunuz.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "one_cikan": "Özellikler",
+      "konu": "Hikâye · Biliyor muydunuz? – Hızlı arama: iki harf yeter",
+      "numara": 19
+    },
+    {
+      "id": "2026-12-19-reel",
+      "tarih": "2026-12-19",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-19_Cmt_Reel-R1_Sure-uyarisi.mp4"
+      ],
+      "kapak": "2026-12-14_2026-12-20/2026-12-19_Cmt_Reel-R1_Sure-uyarisi_kapak.jpg",
+      "aciklama": "Süre doluyor mu? Veliye tek dokunuşla ⏰\n\nHafta sonu içerisi kalabalık; kimin süresi doluyor, akılda tutmak zor.\nDigiPark'ta süresi dolmak üzere olan çocuk Bugün satırına düşer; İçeride listesinde \"Veliye Bildir\"e dokunun, WhatsApp mesajı hazır gelir.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nEn son bir çocuğun süresi dolduğunda veliye nasıl haber verdiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #girişçıkış #işletmeyönetimi",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "01_rhodes-loop.mp3",
+        "metin": "Süre doluyor mu? Veliye Bildir'e dokunun, mesaj hazır. On gün ücretsiz deneyin."
+      },
+      "konu": "Reel R1 – Süre doluyor: Veliye Bildir",
+      "numara": 20
+    },
+    {
+      "id": "2026-12-20-hikaye-1",
+      "tarih": "2026-12-20",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-20_hikaye_1_cta.jpg"
+      ],
+      "aciklama": "",
+      "durum": "onayli",
+      "konu": "Hikâye · CTA / slogan – Yeni haftaya düzenli başlayın + 10 gün",
+      "numara": 21
+    },
+    {
+      "id": "2026-12-20-reel",
+      "tarih": "2026-12-20",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-14_2026-12-20/2026-12-20_Paz_Reel-R6_Haftanin-ozeti.mp4"
+      ],
+      "kapak": "2026-12-14_2026-12-20/2026-12-20_Paz_Reel-R6_Haftanin-ozeti_kapak.jpg",
+      "aciklama": "Bu haftadan aklınızda kalsın 📌\n\n1️⃣ Puan Kulübü (ek hizmet): kartı okutun, puan kendiliğinden\n2️⃣ Kafe adisyonu: kim ne aldı, tek ekranda\n3️⃣ Yoklama: tek dokunuşla\nBonus: kardeş girişi, gün sonu raporu, katılım belgeleri, koyu tema\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nBu hafta parkta en çok vaktinizi alan iş hangisiydi? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #işletmeyönetimi #haftanınözeti",
+      "durum": "onayli",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "06_lofi-guitar-jazz.mp3",
+        "metin": "Bu hafta DigiPark'ta: kartla otomatik puan, kafe adisyonu tek ekranda, yoklama tek dokunuşla. On gün ücretsiz deneyin."
+      },
+      "konu": "Reel R6 – Haftanın özeti: Puan Kulübü · kafe adisyonu · yoklama",
+      "numara": 22
     }
   ]
 }

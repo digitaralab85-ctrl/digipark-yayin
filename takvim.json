@@ -602,12 +602,12 @@
         "2026-12-14_2026-12-20/2026-12-14_hikaye_1_yeni-ozellik.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli",
+      "durum": "hata",
       "one_cikan": "Yenilikler",
       "konu": "Hikâye · 🆕 Yeni özellik – Gün sonu raporu tek ekranda (karusel ön tanıtım)",
       "numara": 1,
       "deneme": 1,
-      "hata": "POST https://graph.facebook.com/17841427411234315/media -> HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"Au6nrUhBLKW4eJTml0YDG-t\"}}"
+      "hata": "POST https://graph.facebook.com/17841427411234315/media_publish -> HTTP 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"Acm20bP1eKlbVQPW9uUDMjm\"}}"
     },
     {
       "id": "2026-12-14-karusel",

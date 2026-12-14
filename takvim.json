@@ -605,7 +605,9 @@
       "durum": "onayli",
       "one_cikan": "Yenilikler",
       "konu": "Hikâye · 🆕 Yeni özellik – Gün sonu raporu tek ekranda (karusel ön tanıtım)",
-      "numara": 1
+      "numara": 1,
+      "deneme": 1,
+      "hata": "POST https://graph.facebook.com/17841427411234315/media -> HTTP 500: {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"Au6nrUhBLKW4eJTml0YDG-t\"}}"
     },
     {
       "id": "2026-12-14-karusel",

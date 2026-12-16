@@ -733,10 +733,13 @@
         "2026-12-14_2026-12-20/2026-12-16_hikaye_1_yeni-ozellik.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "one_cikan": "Atölye",
       "konu": "Hikâye · 🆕 Yeni özellik – Her belgenin kendi numarası var",
-      "numara": 8
+      "numara": 8,
+      "medya_id": "18044273912902764",
+      "link": "https://www.instagram.com/stories/digipark_app/4053214589894518500",
+      "yayin_zamani": "2026-12-16 09:01"
     },
     {
       "id": "2026-12-16-karusel",

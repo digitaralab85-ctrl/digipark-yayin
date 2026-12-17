@@ -827,7 +827,7 @@
       ],
       "kapak": "2026-12-14_2026-12-20/2026-12-17_Per_Reel-R2_Kafe-adisyonu_kapak.jpg",
       "aciklama": "Kafe siparişi kâğıtta mı kalıyor? ☕\n\nÇocuk oyunda, veli kafede; sipariş bir kâğıtta, hesap başka yerde…\n\nDigiPark'ta:\n✅ Her aileye açık adisyon: ürünler adet adet\n✅ \"+ Sipariş\" ile ürünü seçin, adisyona eklensin\n✅ Stok raporu: en çok satan, az kalan, tükenen\n✅ Park süresi ve kafe aynı hesapta\n✅ Adisyon geçmişinde Park / Kafe süzme\n✅ Kasada bilgisayar, elinizde telefon\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen hafta sonu kafe siparişlerini nereye not ettiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #kafe #adisyon",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "seslendirme": {
         "ses": "Charon",
         "muzik": "02_background-music.mp3",
@@ -836,7 +836,10 @@
       "konu": "Reel R2 – 🆕 Kafe adisyonu ve stok: açık adisyon, + Sipariş, Az kaldı/Tükendi, park + kafe aynı hesapta",
       "numara": 13,
       "deneme": 1,
-      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18132510178913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18132510178913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "medya_id": "18137791729809767",
+      "link": "https://www.instagram.com/reel/DhC_yLpAZWV/",
+      "yayin_zamani": "2026-12-17 13:47"
     },
     {
       "id": "2026-12-17-hikaye-2",

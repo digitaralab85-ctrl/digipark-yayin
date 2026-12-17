@@ -834,7 +834,9 @@
         "metin": "Kafe siparişi kâğıtta mı kalıyor? DigiPark'ta açık adisyonda kimin ne aldığı belli. Siparişe dokunun, ürünü seçin. Az kalan ürünü stok raporu gösterir. Park ve kafe aynı hesapta. On gün ücretsiz deneyin."
       },
       "konu": "Reel R2 – 🆕 Kafe adisyonu ve stok: açık adisyon, + Sipariş, Az kaldı/Tükendi, park + kafe aynı hesapta",
-      "numara": 13
+      "numara": 13,
+      "deneme": 1,
+      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18132510178913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
       "id": "2026-12-17-hikaye-2",

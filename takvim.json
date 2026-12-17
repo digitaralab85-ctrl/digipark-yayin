@@ -809,10 +809,13 @@
         "2026-12-14_2026-12-20/2026-12-17_hikaye_1_yeni-ozellik.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "one_cikan": "Yenilikler",
       "konu": "Hikâye · 🆕 Yeni özellik – Az kalan ürünü stok raporu hatırlatır (Reel ön tanıtım)",
-      "numara": 12
+      "numara": 12,
+      "medya_id": "18104202779415963",
+      "link": "https://www.instagram.com/stories/digipark_app/4053939334260281198",
+      "yayin_zamani": "2026-12-17 09:00"
     },
     {
       "id": "2026-12-17-reel",

@@ -913,7 +913,9 @@
         "metin": "Yoklama kâğıdı nerede kaldı? DigiPark'ta yoklamayı al'a dokunun, kim geldi hemen işaretlensin. On gün ücretsiz deneyin."
       },
       "konu": "Reel R4 – Önce/Sonra: kâğıt yoklama listesi → Yoklamayı al",
-      "numara": 17
+      "numara": 17,
+      "deneme": 1,
+      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18132709681913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
       "id": "2026-12-18-hikaye-2",

@@ -905,7 +905,7 @@
       ],
       "kapak": "2026-12-14_2026-12-20/2026-12-18_Cum_Reel-R4_Yoklama_kapak.jpg",
       "aciklama": "Yoklama kâğıdı nerede kaldı? 📋\n\nÖnce: ders başlar, kâğıt masada kalır; kim geldi, kim gelmedi sonra hatırlanmaya çalışılır.\nDigiPark ile: Bugünkü dersler ekranında \"Yoklamayı al\"a dokunun; öğrenciler tek listede, gelenler işaretlenir, ödeme durumu da yanında görünür.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen hafta yoklamayı nerede aldınız: kâğıtta, defterde, telefonda? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #atölye #yoklama",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "one_cikan": "Atölye",
       "seslendirme": {
         "ses": "Charon",
@@ -915,7 +915,10 @@
       "konu": "Reel R4 – Önce/Sonra: kâğıt yoklama listesi → Yoklamayı al",
       "numara": 17,
       "deneme": 1,
-      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18132709681913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18132709681913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "medya_id": "18040805723889197",
+      "link": "https://www.instagram.com/reel/DhFkePKt2rQ/",
+      "yayin_zamani": "2026-12-18 13:46"
     },
     {
       "id": "2026-12-18-hikaye-2",

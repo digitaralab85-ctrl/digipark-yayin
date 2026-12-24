@@ -1153,7 +1153,9 @@
       "dosyalar": [
         "2026-12-21_2026-12-27/2026-12-24_Per_Reel-Flow-F3_Ders-ve-yoklama_sesli.mp4"
       ],
-      "kapak": "2026-12-21_2026-12-27/2026-12-24_Per_Reel-Flow-F3_Ders-ve-yoklama_kapak.jpg"
+      "kapak": "2026-12-21_2026-12-27/2026-12-24_Per_Reel-Flow-F3_Ders-ve-yoklama_kapak.jpg",
+      "deneme": 1,
+      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18133892491913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
       "id": "2026-12-24-hikaye-2",

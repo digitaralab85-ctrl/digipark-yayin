@@ -1121,7 +1121,7 @@
       ],
       "kapak": "2026-12-21_2026-12-27/2026-12-24_Per_Reel-R2_Yedek_kapak.jpg",
       "aciklama": "Tablet bozulursa kayıtlar nerede? 💾\n\nÜyelikler, borçlar, rezervasyonlar tek cihazdaysa bir düşüş hepsini götürür.\n\nDigiPark'ta:\n✅ Her gün ilk açılışta otomatik yedek\n✅ \"Şimdi Yedek Al\" ile istediğiniz an\n✅ Eşitlemeyi açarsanız verileriniz kendi Google Drive hesabınızda durur\n✅ İki cihazda girilen kayıtlar birleşir, biri ötekini silmez\n✅ Bir sorun olursa \"Yedekten Geri Yükle\"\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nTelefonunuz ya da tabletiniz bozulduğunda en son hangi bilgiyi kaybettiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #yedekleme #işletmeyönetimi",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "seslendirme": {
         "ses": "Charon",
         "muzik": "03_i-quit.mp3",
@@ -1130,7 +1130,10 @@
       "konu": "Reel R2 – Yedek ve eşitleme: tablet bozulursa kayıtlar nerede?",
       "numara": 15,
       "deneme": 1,
-      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18133840381913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18133840381913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "medya_id": "18124665136768121",
+      "link": "https://www.instagram.com/reel/DhVBXa_CAwL/",
+      "yayin_zamani": "2026-12-24 13:47"
     },
     {
       "id": "2026-12-24-flow-reel",

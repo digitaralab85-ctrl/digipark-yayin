@@ -1128,7 +1128,9 @@
         "metin": "Tablet bozulursa kayıtlar nerede? DigiPark her gün ilk açılışta otomatik yedek alır. Eşitlemeyi açın, verileriniz kendi Google Drive'ınızda dursun. Bir sorun olursa yedekten geri yükleyin. On gün ücretsiz deneyin."
       },
       "konu": "Reel R2 – Yedek ve eşitleme: tablet bozulursa kayıtlar nerede?",
-      "numara": 15
+      "numara": 15,
+      "deneme": 1,
+      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18133840381913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
       "id": "2026-12-24-flow-reel",

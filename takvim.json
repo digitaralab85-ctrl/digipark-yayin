@@ -1141,7 +1141,7 @@
       "saat": "18:30",
       "tur": "REELS",
       "aciklama": "Ders başladı, kim gelmedi? 🎨\n\nBoyalar açıldı, çocuklar yerleşti; eğitmenin eli dolu, yoklama kâğıdı masada.\nDigiPark'ta eğitmen sınıfı telefondan ya da tabletten açar, geleni tek dokunuşla işaretler. Gelmeyen de kayıtta kalır.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nBu hafta derse gelmeyen öğrenciyi kim fark etti, siz mi eğitmen mi? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #atölye #yoklama",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "flow": "F3",
       "seslendirme": {
         "ses": "Kore",
@@ -1155,7 +1155,10 @@
       ],
       "kapak": "2026-12-21_2026-12-27/2026-12-24_Per_Reel-Flow-F3_Ders-ve-yoklama_kapak.jpg",
       "deneme": 1,
-      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18133892491913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18133892491913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "medya_id": "18158386036545996",
+      "link": "https://www.instagram.com/reel/DhVjlFLoZVu/",
+      "yayin_zamani": "2026-12-24 18:46"
     },
     {
       "id": "2026-12-24-hikaye-2",

@@ -1224,7 +1224,7 @@
       ],
       "kapak": "2026-12-21_2026-12-27/2026-12-25_Cum_Reel-R4_Onam-formu_kapak.jpg",
       "aciklama": "O onam formu hangi çekmecede? 🗂️\n\nÖnce: kâğıt form, eksik imza, dolu bir çekmece. Lazım olduğunda bulunmaz.\nDigiPark ile: veli kuralları ekranda okur, parmağıyla imzalar. Onay, çocuğun giriş kaydıyla birlikte durur; İçeride listesinde \"ONAM\" etiketi görünür.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nEn son bir veli imzaladığı formu sorduğunda bulmak ne kadar sürdü? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #onamformu #çocukgüvenliği",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "seslendirme": {
         "ses": "Charon",
         "muzik": "04_grace-under-pressure.mp3",
@@ -1233,7 +1233,10 @@
       "konu": "Reel R4 – Önce/Sonra: kâğıt onam formu → ekranda imza",
       "numara": 20,
       "deneme": 1,
-      "hata": "HTTP Error 503: Backend.max_conn reached"
+      "hata": "HTTP Error 503: Backend.max_conn reached",
+      "medya_id": "18121766881902578",
+      "link": "https://www.instagram.com/reel/DhXmR3yy7_v/",
+      "yayin_zamani": "2026-12-25 13:48"
     },
     {
       "id": "2026-12-25-flow-reel",

@@ -1231,7 +1231,9 @@
         "metin": "Onam formu hangi çekmecede? DigiPark'ta veli ekranda imzalar, onay giriş kaydıyla birlikte durur. On gün ücretsiz deneyin."
       },
       "konu": "Reel R4 – Önce/Sonra: kâğıt onam formu → ekranda imza",
-      "numara": 20
+      "numara": 20,
+      "deneme": 1,
+      "hata": "HTTP Error 503: Backend.max_conn reached"
     },
     {
       "id": "2026-12-25-flow-reel",

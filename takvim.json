@@ -1,388 +1,7 @@
 {
   "aciklama": "durum: beklemede | onayli | yayinlandi | hata. Yalnızca 'onayli' öğeler yayınlanır. Saatler İstanbul saati.",
-  "paket": "DigiPark_Instagram_2026-12-21_2026-12-27",
+  "paket": "DigiPark_Instagram_2026-12-28_2027-01-03",
   "ogeler": [
-    {
-      "id": "2026-12-06-hikaye-1",
-      "tarih": "2026-12-06",
-      "saat": "09:00",
-      "tur": "STORIES",
-      "dosyalar": [
-        "2026-11-30_2026-12-06/2026-12-06_hikaye_1_yeni-ozellik.jpg"
-      ],
-      "durum": "yayinlandi",
-      "one_cikan": "Yenilikler",
-      "medya_id": "17924016876462588",
-      "link": "https://www.instagram.com/stories/digipark_app/4045966797258666055",
-      "yayin_zamani": "2026-12-06 09:00"
-    },
-    {
-      "id": "2026-12-06-reel",
-      "tarih": "2026-12-06",
-      "saat": "13:30",
-      "tur": "REELS",
-      "dosyalar": [
-        "2026-11-30_2026-12-06/2026-12-06_Paz_Reel-R6_Haftanin-ozeti_sesli.mp4"
-      ],
-      "kapak": "2026-11-30_2026-12-06/2026-12-06_Paz_Reel-R6_Haftanin-ozeti_kapak.jpg",
-      "aciklama": "Aralık'ın ilk haftası: 4 kısa başlık 📌\n\n1️⃣ Hızlı arama: iki harf yazın, çocuk, veli ya da kart bulunsun\n2️⃣ Devamsızlık: son 2 derse gelmeyen Bugün satırında\n3️⃣ Raporlar: hepsi tek Excel dosyasında\n4️⃣ Hatırlatmalar: ders başlamadan bildirim\nBonus: Ayarlar 7 bölümde, test fişi, numaralı katılım belgesi\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonundan yazın.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nBu hafta en çok hangi iş için telefona sarıldınız? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #işletmeyönetimi #haftanınözeti",
-      "durum": "yayinlandi",
-      "seslendirme": {
-        "ses": "Charon",
-        "muzik": "06_lofi-guitar-jazz.mp3",
-        "metin": "Bu hafta DigiPark'ta: iki harfle hızlı arama, derse gelmeyenler sabah ekranında, raporlar tek Excel'de, ders öncesi hatırlatmalar. On gün ücretsiz deneyin."
-      },
-      "medya_id": "18205947427377710",
-      "link": "https://www.instagram.com/reel/DgmpOr0uKfR/",
-      "yayin_zamani": "2026-12-06 13:31"
-    },
-    {
-      "id": "2026-12-07-hikaye-1",
-      "tarih": "2026-12-07",
-      "saat": "09:00",
-      "tur": "STORIES",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-07_hikaye_1_yeni-ozellik.jpg"
-      ],
-      "aciklama": "",
-      "durum": "yayinlandi",
-      "konu": "Hikâye · 🆕 Yeni özellik – Bugün satırı: günün işleri tek satırda",
-      "one_cikan": "Yenilikler",
-      "numara": 1,
-      "medya_id": "18021089615968401",
-      "link": "https://www.instagram.com/stories/digipark_app/4046691595437397214",
-      "yayin_zamani": "2026-12-07 09:01"
-    },
-    {
-      "id": "2026-12-07-karusel",
-      "tarih": "2026-12-07",
-      "saat": "10:30",
-      "tur": "CAROUSEL",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-07_Pzt_Karusel_Sinif-raporu_01.jpg",
-        "2026-12-07_2026-12-13/2026-12-07_Pzt_Karusel_Sinif-raporu_02.jpg",
-        "2026-12-07_2026-12-13/2026-12-07_Pzt_Karusel_Sinif-raporu_03.jpg",
-        "2026-12-07_2026-12-13/2026-12-07_Pzt_Karusel_Sinif-raporu_04.jpg",
-        "2026-12-07_2026-12-13/2026-12-07_Pzt_Karusel_Sinif-raporu_05.jpg"
-      ],
-      "aciklama": "Hangi sınıfınız dolu, hangisi boş kalıyor? 📊\n\nBazı sınıflar hep dolu, bazıları yarı boş; ama hangisinin ne kadar dolduğu ay sonunda bile net olmuyor.\n\nDigiPark'ta:\n✅ Bütün sınıflar tek ekranda: yaş grubu, gün, saat ve doluluk\n✅ Dolan sınıf kırmızıyla işaretli\n✅ Sınıf raporu: her öğrencinin geldi/ders sayısı ve devam yüzdesi\n✅ Bugün, bu hafta, bu ay ya da özel aralık\n✅ Tek dokunuşla Excel'e aktarım\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen ay en boş kalan sınıfınızı neye bakarak fark ettiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #atölye #sınıfyönetimi",
-      "durum": "yayinlandi",
-      "konu": "Karusel: Sınıf doluluk ve devam raporu",
-      "numara": 2,
-      "medya_id": "18085146236372200",
-      "link": "https://www.instagram.com/p/Dgo5dQ_n8lB/",
-      "yayin_zamani": "2026-12-07 10:31"
-    },
-    {
-      "id": "2026-12-07-reel",
-      "tarih": "2026-12-07",
-      "saat": "13:30",
-      "tur": "REELS",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-07_Pzt_Reel-R1_Kapasite_sesli.mp4"
-      ],
-      "kapak": "2026-12-07_2026-12-13/2026-12-07_Pzt_Reel-R1_Kapasite_kapak.jpg",
-      "aciklama": "İçeride kaç çocuk var, kapasite ne durumda? 👀\n\nCumartesi öğleden sonra kapıda sıra var, içerisi kalabalık; saymaya vaktiniz yok.\nDigiPark'ın ana ekranında İçeride ve Kapasite kartları yan yana: kaç çocuk içeride, kaç yer kaldı, tek bakışta.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen cumartesi en kalabalık saatte içeride kaç çocuk vardı? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #kapasite #işletmeyönetimi",
-      "durum": "yayinlandi",
-      "seslendirme": {
-        "ses": "Kore",
-        "muzik": "04_grace-under-pressure.mp3",
-        "metin": "İçeride kaç çocuk var, kapasite ne durumda? Ana ekranda tek bakışta görün. On gün ücretsiz deneyin."
-      },
-      "konu": "Reel R1 – Kapasite ve içerideki çocuk sayısı (ana ekran)",
-      "numara": 3,
-      "medya_id": "18090118850709957",
-      "link": "https://www.instagram.com/reel/DgpOB95yHVR/",
-      "yayin_zamani": "2026-12-07 13:31"
-    },
-    {
-      "id": "2026-12-07-hikaye-2",
-      "tarih": "2026-12-07",
-      "saat": "20:30",
-      "tur": "STORIES",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-07_hikaye_2_biliyor-muydunuz.jpg"
-      ],
-      "aciklama": "",
-      "durum": "yayinlandi",
-      "konu": "Hikâye · Biliyor muydunuz? – Kayıtlar kendi Google Drive'ınızda, günlük yedek",
-      "one_cikan": "Özellikler",
-      "numara": 4,
-      "medya_id": "17958325401083120",
-      "link": "https://www.instagram.com/stories/digipark_app/4047038821070186871",
-      "yayin_zamani": "2026-12-07 20:30"
-    },
-    {
-      "id": "2026-12-08-hikaye-1",
-      "tarih": "2026-12-08",
-      "saat": "09:00",
-      "tur": "STORIES",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-08_hikaye_1_yeni-ozellik.jpg"
-      ],
-      "aciklama": "",
-      "durum": "yayinlandi",
-      "konu": "Hikâye · 🆕 Yeni özellik – Yaklaşan doğum günleri 14 gün önceden (Reel ön tanıtım)",
-      "one_cikan": "Yenilikler",
-      "numara": 5,
-      "medya_id": "17900333586615010",
-      "link": "https://www.instagram.com/stories/digipark_app/4047416384472910059",
-      "yayin_zamani": "2026-12-08 09:01"
-    },
-    {
-      "id": "2026-12-08-reel",
-      "tarih": "2026-12-08",
-      "saat": "13:30",
-      "tur": "REELS",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-08_Sal_Reel-R2_Dogum-gunu-teklifi_sesli.mp4"
-      ],
-      "kapak": "2026-12-07_2026-12-13/2026-12-08_Sal_Reel-R2_Dogum-gunu-teklifi_kapak.jpg",
-      "aciklama": "Aralık'ta kimin doğum günü yaklaşıyor? 🎂\n\nMüdavim çocuğun doğum gününü başka yerde kutladığını sonradan duymak can sıkar.\n\nDigiPark'ta:\n✅ Önümüzdeki 14 günün doğum günleri tek listede\n✅ \"Teklif Gönder\": veliye hazır WhatsApp mesajı\n✅ \"Rezervasyon\": bilgiler hazır doldurulmuş gelir\n✅ Aylık takvim, salon/alan, görevli ve kapora bir arada\n✅ Aynı salona aynı saatte ikinci kayıt girilmez\n✅ Kasada bilgisayar, elinizde telefon: aynı ekran\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen ay bir müdavim çocuğun doğum gününü başka yerde kutladığını sonradan öğrendiğiniz oldu mu? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #doğumgünü #rezervasyon",
-      "durum": "yayinlandi",
-      "one_cikan": "Yenilikler",
-      "seslendirme": {
-        "ses": "Charon",
-        "muzik": "02_background-music.mp3",
-        "metin": "Aralık'ta kimin doğum günü yaklaşıyor? DigiPark önümüzdeki on dört günün doğum günlerini tek listede gösterir. Tek dokunuşla veliye teklif gönderin. Takvim, salon ve kapora bir arada; bilgisayarda da, telefonda da. On gün ücretsiz deneyin."
-      },
-      "konu": "Reel R2 – 🆕 Yaklaşan doğum günleri + Teklif Gönder, rezervasyon takvimi",
-      "numara": 6,
-      "medya_id": "18166008277442495",
-      "link": "https://www.instagram.com/reel/Dgry8kahIhs/",
-      "yayin_zamani": "2026-12-08 13:32"
-    },
-    {
-      "id": "2026-12-09-hikaye-1",
-      "tarih": "2026-12-09",
-      "saat": "09:00",
-      "tur": "STORIES",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-09_hikaye_1_yeni-ozellik.jpg"
-      ],
-      "aciklama": "",
-      "durum": "yayinlandi",
-      "konu": "Hikâye · 🆕 Yeni özellik – Öğrenciler ve veliler tek listede",
-      "one_cikan": "Atölye",
-      "numara": 7,
-      "medya_id": "17881974786567290",
-      "link": "https://www.instagram.com/stories/digipark_app/4048141169774735822",
-      "yayin_zamani": "2026-12-09 09:01"
-    },
-    {
-      "id": "2026-12-09-karusel",
-      "tarih": "2026-12-09",
-      "saat": "10:30",
-      "tur": "CAROUSEL",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-09_Car_Karusel_Coklu-cihaz_01.jpg",
-        "2026-12-07_2026-12-13/2026-12-09_Car_Karusel_Coklu-cihaz_02.jpg",
-        "2026-12-07_2026-12-13/2026-12-09_Car_Karusel_Coklu-cihaz_03.jpg",
-        "2026-12-07_2026-12-13/2026-12-09_Car_Karusel_Coklu-cihaz_04.jpg",
-        "2026-12-07_2026-12-13/2026-12-09_Car_Karusel_Coklu-cihaz_05.jpg"
-      ],
-      "aciklama": "Kasada bilgisayar, elinizde telefon, resepsiyonda tablet 📱💻\n\nParktan çıktığınızda içerisi aklınızda kalmasın.\n\nDigiPark'ta:\n✅ Telefonda: içerideki çocuklar, süreleri, veliye tek dokunuşla mesaj\n✅ Tablette: hızlı giriş, alerji notu, onam formu\n✅ Bilgisayarda: bugünkü dersler, yoklama, raporlar\n✅ Hepsinde aynı ekran\n✅ Kayıtlar kendi Google Drive'ınızda\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen hafta parkta değilken içeride neler olduğunu nasıl öğrendiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #işletmeyönetimi #çoklucihaz",
-      "durum": "yayinlandi",
-      "konu": "Karusel: Telefon, tablet, bilgisayar",
-      "numara": 8,
-      "medya_id": "17979639294157919",
-      "link": "https://www.instagram.com/p/DguDJQwjsls/",
-      "yayin_zamani": "2026-12-09 10:32"
-    },
-    {
-      "id": "2026-12-09-reel",
-      "tarih": "2026-12-09",
-      "saat": "13:30",
-      "tur": "REELS",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-09_Car_Reel-R3_Kis-temizligi_sesli.mp4"
-      ],
-      "kapak": "2026-12-07_2026-12-13/2026-12-09_Car_Reel-R3_Kis-temizligi_kapak.jpg",
-      "aciklama": "Kış hastalık sezonu: temizlikte 4 alışkanlık 🧼\n\n1) Yoğun saatten sonra kısa bir silme turu: top havuzu kenarı, kaydırak girişi, kapı kolları. Öğle ve akşam kalabalığından sonra 10 dakika yeter.\n2) Çorap kuralı kapıda net olsun: çorapsız giriş yok, girişte yedek çorap bulunsun. Kural yazılı olursa tartışma çıkmaz.\n3) Görünür bir el temizliği noktası: girişte ve kafede dezenfektan. Veli görünce güven duyar, çocuk da alışkanlık kazanır.\n4) Temizlik çizelgesini duvara asın: kim, ne zaman, nereyi temizledi; saat ve imzayla. Çalışan unutmaz, veli de görür.\n\nKaydedin, ekibinizle paylaşın 🔖\n\nGeçen kış hastalık sezonunda temizlikte en çok nerede zorlandınız? Yorumlara yazın 👇\n\nDemo isteyenler yoruma DEMO yazabilir 🎈\n\n#oyunparkı #softplay #çocukkafe #hijyen #işletmeipuçları",
-      "durum": "yayinlandi",
-      "seslendirme": {
-        "ses": "Kore",
-        "muzik": "05_soft-jazz-ingenuity.mp3",
-        "metin": "Kışın temizlikte dört alışkanlık. Yoğun saatten sonra kısa silme turu. Kapıda net çorap kuralı. Görünür el temizliği noktası. Duvarda temizlik çizelgesi. Kaydedin, paylaşın."
-      },
-      "konu": "Reel R3 – Ürünsüz ipucu: kış hastalık sezonunda temizlikte 4 alışkanlık",
-      "numara": 9,
-      "medya_id": "18211847602334236",
-      "link": "https://www.instagram.com/reel/DguXnnsRQFY/",
-      "yayin_zamani": "2026-12-09 13:31"
-    },
-    {
-      "id": "2026-12-09-hikaye-2",
-      "tarih": "2026-12-09",
-      "saat": "20:30",
-      "tur": "STORIES",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-09_hikaye_2_cta.jpg"
-      ],
-      "aciklama": "",
-      "durum": "yayinlandi",
-      "konu": "Hikâye · CTA / slogan – Siz oyuna odaklanın, hesabı DigiPark tutsun + 10 gün",
-      "numara": 10,
-      "medya_id": "17933092701183207",
-      "link": "https://www.instagram.com/stories/digipark_app/4048488393126833129",
-      "yayin_zamani": "2026-12-09 20:30"
-    },
-    {
-      "id": "2026-12-10-hikaye-1",
-      "tarih": "2026-12-10",
-      "saat": "09:00",
-      "tur": "STORIES",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-10_hikaye_1_yeni-ozellik.jpg"
-      ],
-      "aciklama": "",
-      "durum": "yayinlandi",
-      "konu": "Hikâye · 🆕 Yeni özellik – Geciken ödemeler ayrı listede (Reel ön tanıtım)",
-      "one_cikan": "Yenilikler",
-      "numara": 11,
-      "medya_id": "18103222958095030",
-      "link": "https://www.instagram.com/stories/digipark_app/4048865931815993929",
-      "yayin_zamani": "2026-12-10 09:01"
-    },
-    {
-      "id": "2026-12-10-reel",
-      "tarih": "2026-12-10",
-      "saat": "13:30",
-      "tur": "REELS",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-10_Per_Reel-R2_Odemeler_sesli.mp4"
-      ],
-      "kapak": "2026-12-07_2026-12-13/2026-12-10_Per_Reel-R2_Odemeler_kapak.jpg",
-      "aciklama": "Kim ödedi, kim gecikti? 💳\n\nAy ortasında defteri açıp tek tek bakmak yerine:\n\nDigiPark'ın Ödemeler ekranında:\n✅ Geciken, Bugün ödenecek ve Yaklaşan ödemeler ayrı listede\n✅ \"Hatırlat\": veliye hazır WhatsApp mesajı\n✅ \"Ödeme al\": nakit mi kart mı seçin, net onay ekranı\n✅ \"Bu dönem ödendi\" ve \"Gecikti\" rozetleri\n✅ Yanlış kayıt mı? Güvenli geri alma\n✅ Telefonda da, bilgisayarda da aynı ekran\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen ay geciken bir ödemeyi veliye en son nasıl hatırlattınız? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #atölye #ödemetakibi",
-      "durum": "yayinlandi",
-      "one_cikan": "Yenilikler",
-      "seslendirme": {
-        "ses": "Charon",
-        "muzik": "07_jazzy-lounge-cafe.mp3",
-        "metin": "Kim ödedi, kim gecikti? DigiPark'ın Ödemeler ekranında geciken, bugün ödenecek ve yaklaşan ödemeler ayrı listede. Tek dokunuşla veliye hatırlatma gönderin, ödemeyi nakit ya da kart olarak alın. On gün ücretsiz deneyin."
-      },
-      "konu": "Reel R2 – 🆕 Ödemeler ekranı: Geciken / Bugün / Yaklaşan, Hatırlat, Ödeme al",
-      "numara": 12,
-      "medya_id": "18162099394513182",
-      "link": "https://www.instagram.com/reel/Dgw8a3zC-es/",
-      "yayin_zamani": "2026-12-10 13:31"
-    },
-    {
-      "id": "2026-12-11-hikaye-1",
-      "tarih": "2026-12-11",
-      "saat": "09:00",
-      "tur": "STORIES",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-11_hikaye_1_biliyor-muydunuz.jpg"
-      ],
-      "aciklama": "",
-      "durum": "yayinlandi",
-      "konu": "Hikâye · Biliyor muydunuz? – Raporları yalnız siz görürsünüz",
-      "one_cikan": "Özellikler",
-      "numara": 13,
-      "medya_id": "17968176993247158",
-      "link": "https://www.instagram.com/stories/digipark_app/4049590729215447918",
-      "yayin_zamani": "2026-12-11 09:01"
-    },
-    {
-      "id": "2026-12-11-karusel",
-      "tarih": "2026-12-11",
-      "saat": "10:30",
-      "tur": "CAROUSEL",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-11_Cum_Karusel_Uyelik_01.jpg",
-        "2026-12-07_2026-12-13/2026-12-11_Cum_Karusel_Uyelik_02.jpg",
-        "2026-12-07_2026-12-13/2026-12-11_Cum_Karusel_Uyelik_03.jpg",
-        "2026-12-07_2026-12-13/2026-12-11_Cum_Karusel_Uyelik_04.jpg",
-        "2026-12-07_2026-12-13/2026-12-11_Cum_Karusel_Uyelik_05.jpg"
-      ],
-      "aciklama": "Kimin kaç saati kaldı, biliyor musunuz? ⏳\n\nPaket alan veli \"kaç saatimiz kaldı?\" diye sorduğunda defter karıştırmayın.\n\nDigiPark'ta:\n✅ Her üyede kalan süre, çubukla görünür\n✅ Süre yükle, düzenle, hediye süre ver\n✅ Ödeme geçmişi tek dokunuşla\n✅ Kardeş üyeliği: veli telefonu tanınır, kardeş aynı veliye bağlanır\n✅ Üyelik raporu: aktif üyelikler, kalan bakiye, süresi dolanlar\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nEn son bir veli kalan saatini sorduğunda cevabı nereden buldunuz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #üyelik #paketsatış",
-      "durum": "yayinlandi",
-      "konu": "Karusel: Üyelik ve kardeş üyeliği",
-      "numara": 14,
-      "medya_id": "17917632888577104",
-      "link": "https://www.instagram.com/p/DgzMpyvDc_G/",
-      "yayin_zamani": "2026-12-11 10:31"
-    },
-    {
-      "id": "2026-12-11-reel",
-      "tarih": "2026-12-11",
-      "saat": "13:30",
-      "tur": "REELS",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-11_Cum_Reel-R4_Sure-ve-cikis_sesli.mp4"
-      ],
-      "kapak": "2026-12-07_2026-12-13/2026-12-11_Cum_Reel-R4_Sure-ve-cikis_kapak.jpg",
-      "aciklama": "Giriş saati kâğıtta, dakika hesap makinesinde mi? ⏱️\n\nÖnce: defterde giriş saatleri, çıkışta \"kaç dakika oldu?\" hesabı, arkada bekleyen veliler.\nDigiPark ile: İçeride listesinde her çocuğun süresi kendiliğinden sayılır; çıkışa dokunduğunuzda park süresi ve kafe siparişleri tek fişte hazır gelir.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nEn son bir velinin \"o kadar kalmadık\" dediği oldu mu, nasıl çözdünüz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #girişçıkış #işletmeyönetimi",
-      "durum": "yayinlandi",
-      "seslendirme": {
-        "ses": "Charon",
-        "muzik": "03_i-quit.mp3",
-        "metin": "Giriş saati kâğıtta, dakika hesap makinesinde mi? DigiPark'ta süre kendiliğinden sayılır, çıkışta hesap hazır gelir. On gün ücretsiz deneyin."
-      },
-      "konu": "Reel R4 – Önce/Sonra: kâğıtta giriş saati + hesap makinesi → süre kendiliğinden sayılır, çıkışta hesap hazır",
-      "numara": 15,
-      "medya_id": "18113753263908917",
-      "link": "https://www.instagram.com/reel/DgzhNb_BhIY/",
-      "yayin_zamani": "2026-12-11 13:31"
-    },
-    {
-      "id": "2026-12-11-hikaye-2",
-      "tarih": "2026-12-11",
-      "saat": "20:30",
-      "tur": "STORIES",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-11_hikaye_2_yeni-ozellik.jpg"
-      ],
-      "aciklama": "",
-      "durum": "yayinlandi",
-      "konu": "Hikâye · 🆕 Yeni özellik – Puan Kulübü (ek hizmet, denemeye dahil değil)",
-      "one_cikan": "Yenilikler",
-      "numara": 16,
-      "medya_id": "18058383863594276",
-      "link": "https://www.instagram.com/stories/digipark_app/4049937934127294123",
-      "yayin_zamani": "2026-12-11 20:30"
-    },
-    {
-      "id": "2026-12-12-hikaye-1",
-      "tarih": "2026-12-12",
-      "saat": "09:00",
-      "tur": "STORIES",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-12_hikaye_1_biliyor-muydunuz.jpg"
-      ],
-      "aciklama": "",
-      "durum": "yayinlandi",
-      "konu": "Hikâye · Biliyor muydunuz? – Excel listesini 3 adımda aktarın",
-      "one_cikan": "Özellikler",
-      "numara": 17,
-      "medya_id": "18361691245301982",
-      "link": "https://www.instagram.com/stories/digipark_app/4050315490945203211",
-      "yayin_zamani": "2026-12-12 09:01"
-    },
-    {
-      "id": "2026-12-12-reel",
-      "tarih": "2026-12-12",
-      "saat": "13:30",
-      "tur": "REELS",
-      "dosyalar": [
-        "2026-12-07_2026-12-13/2026-12-12_Cmt_Reel-R1_Bugunku-dersler_sesli.mp4"
-      ],
-      "kapak": "2026-12-07_2026-12-13/2026-12-12_Cmt_Reel-R1_Bugunku-dersler_kapak.jpg",
-      "aciklama": "Hangi ders başladı, hangisi 20 dk sonra? 🗓️\n\nDigiPark'ın Bugünkü dersler ekranında her ders saatiyle, eğitmeniyle ve doluluğuyla: \"Şimdi derste\", \"Yoklama bekliyor\", \"20 dk sonra\". Yoklamayı da buradan alırsınız.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen hafta geç başlayan ya da yoklaması unutulan bir ders oldu mu? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #atölye #yoklama",
-      "durum": "yayinlandi",
-      "one_cikan": "Atölye",
-      "seslendirme": {
-        "ses": "Kore",
-        "muzik": "01_rhodes-loop.mp3",
-        "metin": "Hangi ders başladı, hangisi yirmi dakika sonra? Bugünkü dersler tek ekranda. On gün ücretsiz deneyin."
-      },
-      "konu": "Reel R1 – 🆕 Bugünkü dersler: Şimdi derste / Yoklama bekliyor / 20 dk sonra",
-      "numara": 18,
-      "medya_id": "18352237075273963",
-      "link": "https://www.instagram.com/reel/Dg2GACxoDik/",
-      "yayin_zamani": "2026-12-12 13:31"
-    },
     {
       "id": "2026-12-13-hikaye-1",
       "tarih": "2026-12-13",
@@ -842,23 +461,6 @@
       "yayin_zamani": "2026-12-20 13:31"
     },
     {
-      "id": "2026-12-21-hikaye-1",
-      "tarih": "2026-12-21",
-      "saat": "12:30",
-      "tur": "STORIES",
-      "dosyalar": [
-        "2026-12-21_2026-12-27/2026-12-21_hikaye_1_yeni-ozellik.jpg"
-      ],
-      "aciklama": "",
-      "durum": "yayinlandi",
-      "konu": "Hikâye · 🆕 Yeni özellik – Veli mesajlarını kendi dilinizle yazın",
-      "one_cikan": "Yenilikler",
-      "numara": 1,
-      "medya_id": "17948591829090926",
-      "link": "https://www.instagram.com/stories/digipark_app/4056944245146927911",
-      "yayin_zamani": "2026-12-21 12:31"
-    },
-    {
       "id": "2026-12-21-karusel",
       "tarih": "2026-12-21",
       "saat": "10:30",
@@ -877,6 +479,23 @@
       "medya_id": "18142039750632224",
       "link": "https://www.instagram.com/p/DhNImWhiWHf/",
       "yayin_zamani": "2026-12-21 12:16"
+    },
+    {
+      "id": "2026-12-21-hikaye-1",
+      "tarih": "2026-12-21",
+      "saat": "12:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-21_2026-12-27/2026-12-21_hikaye_1_yeni-ozellik.jpg"
+      ],
+      "aciklama": "",
+      "durum": "yayinlandi",
+      "konu": "Hikâye · 🆕 Yeni özellik – Veli mesajlarını kendi dilinizle yazın",
+      "one_cikan": "Yenilikler",
+      "numara": 1,
+      "medya_id": "17948591829090926",
+      "link": "https://www.instagram.com/stories/digipark_app/4056944245146927911",
+      "yayin_zamani": "2026-12-21 12:31"
     },
     {
       "id": "2026-12-21-reel",
@@ -1376,6 +995,438 @@
       "medya_id": "18129426674515410",
       "link": "https://www.instagram.com/reel/DhcuDZsipib/",
       "yayin_zamani": "2026-12-27 13:32"
+    },
+    {
+      "id": "2026-12-28-hikaye-1",
+      "tarih": "2026-12-28",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-28_hikaye_1_yeni-ozellik.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · 🆕 Yeni özellik – Ödemeler üç ayrı listede (karusel ön tanıtım)",
+      "one_cikan": "Yenilikler",
+      "numara": 1
+    },
+    {
+      "id": "2026-12-28-karusel",
+      "tarih": "2026-12-28",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-28_Pzt_Karusel_Odemeler_01.jpg",
+        "2026-12-28_2027-01-03/2026-12-28_Pzt_Karusel_Odemeler_02.jpg",
+        "2026-12-28_2027-01-03/2026-12-28_Pzt_Karusel_Odemeler_03.jpg",
+        "2026-12-28_2027-01-03/2026-12-28_Pzt_Karusel_Odemeler_04.jpg",
+        "2026-12-28_2027-01-03/2026-12-28_Pzt_Karusel_Odemeler_05.jpg"
+      ],
+      "aciklama": "Ocak ödemeleri başlıyor: kimde kaldı? 💳\n\nDefterde satır satır aramak yerine tek ekrana bakın.\n\nDigiPark'ın Ödemeler ekranında:\n✅ Geciken, bugün ödenecek ve yaklaşan ayrı listelerde\n✅ \"Hatırlat\": veliye hazır WhatsApp mesajı\n✅ \"Ödeme al\": nakit ya da kart, net onay ekranı\n✅ Veliye makbuz, yanlışsa güvenli geri alma\n✅ Ödeme planı günlük, haftalık ya da aylık\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nAralık ayında kaç veliye ödeme hatırlatması yazdınız, nasıl yazdınız? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #ödemetakibi #atölye",
+      "durum": "beklemede",
+      "konu": "Karusel: Ödemeler ve hatırlatma",
+      "numara": 2
+    },
+    {
+      "id": "2026-12-28-reel",
+      "tarih": "2026-12-28",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-28_Pzt_Reel-R1_Bugun-satiri.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2026-12-28_Pzt_Reel-R1_Bugun-satiri_kapak.jpg",
+      "aciklama": "Sabah parka girince ilk neye bakıyorsunuz? ☀️\n\nDefter mi, WhatsApp mı, yapışkan not mu?\nDigiPark'ta ekranın üstündeki Bugün satırı günün işlerini sayar: yoklama bekleyen ders, geciken ödeme, bugünkü rezervasyon, süresi dolan çocuk, bu haftaki doğum günleri. Dokunun, kimler bekliyor görün.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nBu sabah parka girince ilk neye baktınız? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #işletmeyönetimi #oyunalanı",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "01_rhodes-loop.mp3",
+        "metin": "Sabah ilk bakış: günün işleri tek satırda. Dokunun, kimin beklediğini görün. On gün ücretsiz deneyin."
+      },
+      "konu": "Reel R1 – Bugün satırı: günün işleri tek satırda",
+      "one_cikan": "Yenilikler",
+      "numara": 3
+    },
+    {
+      "id": "2026-12-28-hikaye-2",
+      "tarih": "2026-12-28",
+      "saat": "20:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-28_hikaye_2_biliyor-muydunuz.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · Biliyor muydunuz? – Yetişkin öğrenciye tebrik mesajı hazır",
+      "one_cikan": "Özellikler",
+      "numara": 4
+    },
+    {
+      "id": "2026-12-29-hikaye-1",
+      "tarih": "2026-12-29",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-29_hikaye_1_yeni-ozellik.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · 🆕 Yeni özellik – Açılışta \"Kim kullanıyor?\" (Reel ön tanıtım)",
+      "one_cikan": "Yenilikler",
+      "numara": 5
+    },
+    {
+      "id": "2026-12-29-reel",
+      "tarih": "2026-12-29",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-29_Sal_Reel-R2_Calisan-yetkileri.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2026-12-29_Sal_Reel-R2_Calisan-yetkileri_kapak.jpg",
+      "aciklama": "Sömestrde yeni eleman mı alıyorsunuz? 👥\n\nYeni gelen herkes her şeyi görmek zorunda değil.\n\nDigiPark'ta:\n✅ Yönetici ve çalışan şifresi\n✅ Çalışan hangi bölümleri görsün, tek tek işaretleyin\n✅ Açılışta \"Kim kullanıyor?\" diye sorar\n✅ Adlı çalışanlar kendi şifresiyle girer, işlem adıyla kaydedilir\n✅ Raporlar ve ayarlar yalnız yöneticide\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nEn son bir çalışanınız kayda yanlış bir şey girdiğinde bunu nasıl fark ettiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #personel #işletmeyönetimi",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "02_background-music.mp3",
+        "metin": "Sömestrde yeni eleman mı alıyorsunuz? DigiPark'ta yetkiyi siz verin. Hangi bölümü göreceğini tek tek işaretleyin. Her çalışan kendi şifresiyle girer, yaptığı işlem adıyla kaydedilir. Raporlar ve ayarlar yalnız sizde. On gün ücretsiz deneyin."
+      },
+      "konu": "Reel R2 – Çalışan şifresi ve yetkiler",
+      "numara": 6
+    },
+    {
+      "id": "2026-12-29-flow-reel",
+      "tarih": "2026-12-29",
+      "saat": "18:30",
+      "tur": "REELS",
+      "aciklama": "Süre doldu, veli nerede? ⏱️\n\nÇocuk hâlâ kaydırakta, velisi kafede sohbete dalmış. Görevli masaları tek tek dolaşıyor.\nDigiPark'ta İçeride listesi her çocuğun süresini canlı tutar; süresi dolmak üzere olanlar isimleriyle görünür. \"Veliye Bildir\"e dokunun, WhatsApp mesajı hazır.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen hafta süresi dolan bir çocuğun velisine nasıl ulaştınız? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #oyunalanı #işletmeyönetimi",
+      "durum": "video-bekliyor",
+      "flow": "F1",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "03_i-quit.mp3",
+        "metin": "Süre doldu, veli nerede? İçeride listesi kimin süresinin dolduğunu gösterir. On gün ücretsiz deneyin."
+      },
+      "konu": "Flow Reel F1 – Süre doldu, veli nerede?",
+      "numara": 7
+    },
+    {
+      "id": "2026-12-29-hikaye-2",
+      "tarih": "2026-12-29",
+      "saat": "20:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-29_hikaye_2_biliyor-muydunuz.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · Biliyor muydunuz? – Çalışan hangi bölümü görsün, siz seçersiniz",
+      "one_cikan": "Özellikler",
+      "numara": 8
+    },
+    {
+      "id": "2026-12-30-hikaye-1",
+      "tarih": "2026-12-30",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-30_hikaye_1_biliyor-muydunuz.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · Biliyor muydunuz? – Üç haftadır gelmeyen gün sonu raporunda (karusel ön tanıtım)",
+      "one_cikan": "Atölye",
+      "numara": 9
+    },
+    {
+      "id": "2026-12-30-karusel",
+      "tarih": "2026-12-30",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-30_Car_Karusel_Devamsizlik_01.jpg",
+        "2026-12-28_2027-01-03/2026-12-30_Car_Karusel_Devamsizlik_02.jpg",
+        "2026-12-28_2027-01-03/2026-12-30_Car_Karusel_Devamsizlik_03.jpg",
+        "2026-12-28_2027-01-03/2026-12-30_Car_Karusel_Devamsizlik_04.jpg",
+        "2026-12-28_2027-01-03/2026-12-30_Car_Karusel_Devamsizlik_05.jpg"
+      ],
+      "aciklama": "Üst üste iki derse kim gelmedi? 🎨\n\nÖğrenci bir anda gitmez; önce bir, sonra iki ders kaçırır.\n\nDigiPark'ta:\n✅ Son 2 derse gelmeyenler sabah Bugün satırında\n✅ \"Veliye yaz\": hazır WhatsApp mesajı\n✅ \"Telafi ver\": kaçan dersin yerine\n✅ Son 3 haftada hiç gelmeyenler gün sonu raporunda\n✅ Yoklama tek dokunuşla, devam kendiliğinden\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nBu ay üst üste gelmeyen bir öğrencinin velisini aradınız mı, ne öğrendiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #atölye #devamsızlık",
+      "durum": "beklemede",
+      "konu": "Karusel: Devamsızlık ve telafi",
+      "numara": 10
+    },
+    {
+      "id": "2026-12-30-reel",
+      "tarih": "2026-12-30",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-30_Car_Reel-R3_Veli-sikayeti.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2026-12-30_Car_Reel-R3_Veli-sikayeti_kapak.jpg",
+      "aciklama": "Veli şikâyet etti. Nasıl cevap verirsiniz? 💬\n\n1) Önce dinleyin: sözünü kesmeyin, ne olduğunu kendi cümlesiyle anlatsın.\n2) Teşekkür edin: söylediği için. Sessizce giden veli daha büyük kayıptır.\n3) Ne yapacağınızı net söyleyin: \"Bugün kontrol ediyoruz, yarın size yazacağım.\"\n4) Sözünüzü tutun: sonucu ertesi gün siz bildirin; veli tekrar sormak zorunda kalmasın.\n\nKaydedin, ekibinizle paylaşın 🔖\n\nEn son aldığınız veli şikâyeti neydi, nasıl çözdünüz? Yorumlara yazın 👇\n\nDemo isteyenler yoruma DEMO yazabilir 🎈\n\n#oyunparkı #softplay #çocukkafe #müşterideneyimi #işletmeipuçları",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "04_grace-under-pressure.mp3",
+        "metin": "Veli şikâyet etti, nasıl cevap verirsiniz? Önce dinleyin. Söylediği için teşekkür edin. Ne yapacağınızı kısaca söyleyin. Ertesi gün sözünüzü tutup haber verin. Kaydedin, ekibinizle paylaşın."
+      },
+      "konu": "Reel R3 – Ürünsüz ipucu: veli şikâyetine 4 adımda cevap",
+      "numara": 11
+    },
+    {
+      "id": "2026-12-30-flow-reel",
+      "tarih": "2026-12-30",
+      "saat": "18:30",
+      "tur": "REELS",
+      "aciklama": "Her hafta gelen çocuğun doğum günü ne zaman? 🎂\n\nAile partiyi başka yerde yaptıktan sonra öğrenmek can sıkar.\nDigiPark önümüzdeki 14 günün doğum günlerini listeler. \"Teklif Gönder\"e dokunun; velinin adı ve tarih yazılı mesaj hazır, rezervasyon formu da dolu gelir.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nMüdavim bir çocuğun doğum gününü en son nereden öğrendiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #doğumgünü #rezervasyon",
+      "durum": "video-bekliyor",
+      "flow": "F2",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "05_soft-jazz-ingenuity.mp3",
+        "metin": "Müdavim çocuğun doğum günü yaklaşıyor mu? Ekran on dört gün önceden haber verir. On gün ücretsiz deneyin."
+      },
+      "konu": "Flow Reel F2 – Müdavim çocuğun doğum günü yaklaşıyor",
+      "numara": 12
+    },
+    {
+      "id": "2026-12-30-hikaye-2",
+      "tarih": "2026-12-30",
+      "saat": "20:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-30_hikaye_2_yeni-ozellik.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · 🆕 Yeni özellik – Gelmeyen öğrenciye telafi verin",
+      "one_cikan": "Atölye",
+      "numara": 13
+    },
+    {
+      "id": "2026-12-31-hikaye-1",
+      "tarih": "2026-12-31",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-31_hikaye_1_yeni-ozellik.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · 🆕 Yeni özellik – Gün sonu raporu WhatsApp'ınıza",
+      "one_cikan": "Yenilikler",
+      "numara": 14
+    },
+    {
+      "id": "2026-12-31-reel",
+      "tarih": "2026-12-31",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-31_Per_Reel-R2_Yil-raporu.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2026-12-31_Per_Reel-R2_Yil-raporu_kapak.jpg",
+      "aciklama": "Yılın son günü: 2026 nasıl geçti? 📊\n\nHangi ay yoğundu, hangi sınıf doldu, kasaya ne girdi? Tahminle değil, rakamla bakın.\n\nDigiPark raporlarında:\n✅ Ciro ve kasa: nakit ve kart ayrı\n✅ Sınıf sınıf doluluk ve devam\n✅ Üyelikler: kalan bakiye, biten süre\n✅ Bugün, hafta, ay ya da özel aralık\n✅ \"Tümünü Excel'e Aktar\": her rapor ayrı sayfada\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\n2026'nın en yoğun ayı hangisiydi, bunu nereden biliyorsunuz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #yılsonu #raporlama",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "06_lofi-guitar-jazz.mp3",
+        "metin": "Yılın son günü, 2026 nasıl geçti? DigiPark raporlarında ciro ve kasa, nakit ve kart ayrı. Sınıf sınıf doluluk ve devam. Üyeliklerde kalan bakiye. Dönemi seçin, hepsini tek Excel dosyasına aktarın. On gün ücretsiz deneyin."
+      },
+      "konu": "Reel R2 – Yılın son günü: raporlar ve tek Excel",
+      "numara": 15
+    },
+    {
+      "id": "2026-12-31-flow-reel",
+      "tarih": "2026-12-31",
+      "saat": "18:30",
+      "tur": "REELS",
+      "aciklama": "\"Sömestr kursunda yer var mı?\" ❄️\n\nVeli masada bekliyor; siz kayıt kâğıtlarını sayıyorsunuz.\nDigiPark'ta her sınıfın doluluğu listede yazar: 5/8 ise üç yer var. Yeni öğrenciyi kaydedin, veli bilgisi ve ödeme planı aynı kayıtta dursun.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen sömestrde bir atölye dolduğunda yer soran veliye ne dediniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #sömestr #atölye",
+      "durum": "video-bekliyor",
+      "flow": "F3",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "07_jazzy-lounge-cafe.mp3",
+        "metin": "Sömestr kaydı soruluyor, yer kaldı mı? Sınıfın doluluğu ekranda. On gün ücretsiz deneyin."
+      },
+      "konu": "Flow Reel F3 – Sömestr kaydı: yer kaldı mı?",
+      "numara": 16
+    },
+    {
+      "id": "2026-12-31-hikaye-2",
+      "tarih": "2026-12-31",
+      "saat": "20:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-31_hikaye_2_cta.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · CTA / slogan – Yeni yıla yeni düzenle girin + 10 gün",
+      "numara": 17
+    },
+    {
+      "id": "2027-01-01-hikaye-1",
+      "tarih": "2027-01-01",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-01_hikaye_1_yilbasi.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · Yılbaşı kutlaması – Mutlu yıllar 2027 (satış yok)",
+      "numara": 18
+    },
+    {
+      "id": "2027-01-01-karusel",
+      "tarih": "2027-01-01",
+      "saat": "10:30",
+      "tur": "CAROUSEL",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-01_Cum_Karusel_Kafe-ve-stok_01.jpg",
+        "2026-12-28_2027-01-03/2027-01-01_Cum_Karusel_Kafe-ve-stok_02.jpg",
+        "2026-12-28_2027-01-03/2027-01-01_Cum_Karusel_Kafe-ve-stok_03.jpg",
+        "2026-12-28_2027-01-03/2027-01-01_Cum_Karusel_Kafe-ve-stok_04.jpg",
+        "2026-12-28_2027-01-03/2027-01-01_Cum_Karusel_Kafe-ve-stok_05.jpg"
+      ],
+      "aciklama": "Tatil günü kafe yetişiyor mu? ☕\n\nKalabalıkta siparişler karışır, poğaça bir anda biter.\n\nDigiPark'ta:\n✅ Her aileye açık adisyon, ürünler adet adet\n✅ \"+ Sipariş\" ile menüden iki dokunuş\n✅ \"Az kaldı\" ve \"Tükendi\" rozetleri\n✅ Stok raporu: en çok satan, az kalan, hiç satılmayan\n✅ Park ve kafe tek hesapta, tek fişte\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nEn son hangi ürün siz fark etmeden bitti? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #kafe #stoktakibi",
+      "durum": "beklemede",
+      "konu": "Karusel: Kafe ve stok",
+      "numara": 19
+    },
+    {
+      "id": "2027-01-01-reel",
+      "tarih": "2027-01-01",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-01_Cum_Reel-R4_Veli-rehberi.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2027-01-01_Cum_Reel-R4_Veli-rehberi_kapak.jpg",
+      "aciklama": "Velinin numarası hangi defterde? 📒\n\nÖnce: bir defter, iki telefon, birkaç yapışkan not. Lazım olduğunda hiçbiri elinizde değil.\nDigiPark ile: bütün öğrenciler ve veliler tek listede. Adı, veliyi ya da telefonu yazın; sınıfı ve ödeme durumu da yanında gelsin.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nBir velinin numarasını en son bulmak ne kadar sürdü? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #atölye #velibilgisi",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "01_rhodes-loop.mp3",
+        "metin": "Velinin numarası hangi defterde? DigiPark'ta öğrenciler ve veliler tek listede. Adı yazın, veli ve sınıf hazır. On gün ücretsiz deneyin."
+      },
+      "konu": "Reel R4 – Önce/Sonra: veli numaraları defterde → Öğrenciler ve veliler",
+      "one_cikan": "Atölye",
+      "numara": 20
+    },
+    {
+      "id": "2027-01-01-flow-reel",
+      "tarih": "2027-01-01",
+      "saat": "18:30",
+      "tur": "REELS",
+      "aciklama": "Tatil günü: içeride kaç çocuk var? 🎈\n\nKapı açıldı, aileler arka arkaya geliyor. Saymaya kalksanız işin içinden çıkamazsınız.\nDigiPark'ta ana ekranda İçeride ve Kapasite kartları anlık yazar. Kapasiteyi siz belirlersiniz; dolmaya yaklaşınca ekran uyarır.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen tatil gününde içeride en fazla kaç çocuk vardı? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #kapasite #tatil",
+      "durum": "video-bekliyor",
+      "flow": "F4",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "02_background-music.mp3",
+        "metin": "Tatil günü içeride kaç çocuk var? Kapasite kartı tek bakışta söyler. On gün ücretsiz deneyin."
+      },
+      "konu": "Flow Reel F4 – Tatil günü: içeride kaç çocuk var?",
+      "numara": 21
+    },
+    {
+      "id": "2027-01-01-hikaye-2",
+      "tarih": "2027-01-01",
+      "saat": "20:30",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-01_hikaye_2_yeni-ozellik.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · 🆕 Yeni özellik – Poğaça bitmeden ekran haber verir (stok)",
+      "one_cikan": "Yenilikler",
+      "numara": 22
+    },
+    {
+      "id": "2027-01-02-hikaye-1",
+      "tarih": "2027-01-02",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-02_hikaye_1_biliyor-muydunuz.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · Biliyor muydunuz? – Öğrenciyi başka sınıfa taşıyın",
+      "one_cikan": "Atölye",
+      "numara": 23
+    },
+    {
+      "id": "2027-01-02-reel",
+      "tarih": "2027-01-02",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-02_Cmt_Reel-R1_Koyu-tema.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2027-01-02_Cmt_Reel-R1_Koyu-tema_kapak.jpg",
+      "aciklama": "Akşam vardiyasında ekran göz mü yoruyor? 🌙\n\nIşıklar kısılınca parlak ekran rahatsız eder.\nDigiPark'ta Ayarlar › Görünüm: açık, koyu ya da otomatik. Fiş, belge ve QR kart her zaman açık renkte çıkar.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nDün akşam kapanışta ekran başında kaç dakika geçirdiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #koyutema #işletmeyönetimi",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "03_i-quit.mp3",
+        "metin": "Akşam vardiyasında ekran göz yormasın. Açık, koyu ya da otomatik tema, siz seçin. On gün ücretsiz deneyin."
+      },
+      "konu": "Reel R1 – Koyu tema: akşam vardiyasında göz yormaz",
+      "one_cikan": "Yenilikler",
+      "numara": 24
+    },
+    {
+      "id": "2027-01-02-flow-reel",
+      "tarih": "2027-01-02",
+      "saat": "18:30",
+      "tur": "REELS",
+      "aciklama": "Parti bitti, kalan ödeme ne kadardı? 🎉\n\nBalonlar toplanıyor, veli teşekkür ediyor; siz kaporayı hatırlamaya çalışıyorsunuz.\nDigiPark'ta her rezervasyonda kapora, kalan tutar, kişi sayısı ve özel istekler tek kayıtta. Ödemeyi alın, kayıt kapansın.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nEn son bir doğum günü partisinde kalan ödemeyi ne zaman aldınız, partiden önce mi sonra mı? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #doğumgünüpartisi #rezervasyon",
+      "durum": "video-bekliyor",
+      "flow": "F5",
+      "seslendirme": {
+        "ses": "Kore",
+        "muzik": "04_grace-under-pressure.mp3",
+        "metin": "Parti bitti, kalan ödeme hazır mı? Kapora ve kalan tutar kayıtta yazar. On gün ücretsiz deneyin."
+      },
+      "konu": "Flow Reel F5 – Parti bitti: kalan ödeme",
+      "numara": 25
+    },
+    {
+      "id": "2027-01-03-hikaye-1",
+      "tarih": "2027-01-03",
+      "saat": "09:00",
+      "tur": "STORIES",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-03_hikaye_1_cta.jpg"
+      ],
+      "aciklama": "",
+      "durum": "beklemede",
+      "konu": "Hikâye · CTA / slogan – Yeni yılın ilk haftası bitti + 10 gün",
+      "numara": 26
+    },
+    {
+      "id": "2027-01-03-reel",
+      "tarih": "2027-01-03",
+      "saat": "13:30",
+      "tur": "REELS",
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-03_Paz_Reel-R6_Haftanin-ozeti.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2027-01-03_Paz_Reel-R6_Haftanin-ozeti_kapak.jpg",
+      "aciklama": "Yeni yılın ilk haftasından 4 not 📌\n\n1️⃣ Ödemeler üç listede: geciken, bugün, yaklaşan\n2️⃣ Her çalışana kendi şifresi ve yetkisi\n3️⃣ Yılın raporu tek Excel dosyasında\n4️⃣ Az kalan ürün stok raporunda\nBonus: Bugün satırı, telafi dersi, veli listesi, koyu tema\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nYeni yılın ilk haftasında parkta sizi en çok ne uğraştırdı? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #haftanınözeti #işletmeyönetimi",
+      "durum": "beklemede",
+      "seslendirme": {
+        "ses": "Charon",
+        "muzik": "05_soft-jazz-ingenuity.mp3",
+        "metin": "Bu hafta DigiPark'ta: ödemeler üç listede, her çalışana kendi şifresi, yılın raporu tek Excel'de, az kalan ürün stok raporunda. On gün ücretsiz deneyin."
+      },
+      "konu": "Reel R6 – Haftanın özeti: ödemeler · çalışanlar · yıl raporu · stok",
+      "numara": 27
     }
   ]
 }

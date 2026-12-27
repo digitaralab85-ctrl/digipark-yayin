@@ -1100,7 +1100,7 @@
       "saat": "18:30",
       "tur": "REELS",
       "aciklama": "Süre doldu, veli nerede? ⏱️\n\nÇocuk hâlâ kaydırakta, velisi kafede sohbete dalmış. Görevli masaları tek tek dolaşıyor.\nDigiPark'ta İçeride listesi her çocuğun süresini canlı tutar; süresi dolmak üzere olanlar isimleriyle görünür. \"Veliye Bildir\"e dokunun, WhatsApp mesajı hazır.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen hafta süresi dolan bir çocuğun velisine nasıl ulaştınız? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #oyunalanı #işletmeyönetimi",
-      "durum": "video-bekliyor",
+      "durum": "beklemede",
       "flow": "F1",
       "seslendirme": {
         "ses": "Kore",
@@ -1108,7 +1108,11 @@
         "metin": "Süre doldu, veli nerede? İçeride listesi kimin süresinin dolduğunu gösterir. On gün ücretsiz deneyin."
       },
       "konu": "Flow Reel F1 – Süre doldu, veli nerede?",
-      "numara": 7
+      "numara": 7,
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-29_Sal_Reel-Flow-F1_Sure-doldu.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2026-12-29_Sal_Reel-Flow-F1_Sure-doldu_kapak.jpg"
     },
     {
       "id": "2026-12-29-hikaye-2",
@@ -1180,7 +1184,7 @@
       "saat": "18:30",
       "tur": "REELS",
       "aciklama": "Her hafta gelen çocuğun doğum günü ne zaman? 🎂\n\nAile partiyi başka yerde yaptıktan sonra öğrenmek can sıkar.\nDigiPark önümüzdeki 14 günün doğum günlerini listeler. \"Teklif Gönder\"e dokunun; velinin adı ve tarih yazılı mesaj hazır, rezervasyon formu da dolu gelir.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nMüdavim bir çocuğun doğum gününü en son nereden öğrendiniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #doğumgünü #rezervasyon",
-      "durum": "video-bekliyor",
+      "durum": "beklemede",
       "flow": "F2",
       "seslendirme": {
         "ses": "Charon",
@@ -1188,7 +1192,11 @@
         "metin": "Müdavim çocuğun doğum günü yaklaşıyor mu? Ekran on dört gün önceden haber verir. On gün ücretsiz deneyin."
       },
       "konu": "Flow Reel F2 – Müdavim çocuğun doğum günü yaklaşıyor",
-      "numara": 12
+      "numara": 12,
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-30_Car_Reel-Flow-F2_Mudavim-dogum-gunu.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2026-12-30_Car_Reel-Flow-F2_Mudavim-dogum-gunu_kapak.jpg"
     },
     {
       "id": "2026-12-30-hikaye-2",
@@ -1243,7 +1251,7 @@
       "saat": "18:30",
       "tur": "REELS",
       "aciklama": "\"Sömestr kursunda yer var mı?\" ❄️\n\nVeli masada bekliyor; siz kayıt kâğıtlarını sayıyorsunuz.\nDigiPark'ta her sınıfın doluluğu listede yazar: 5/8 ise üç yer var. Yeni öğrenciyi kaydedin, veli bilgisi ve ödeme planı aynı kayıtta dursun.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen sömestrde bir atölye dolduğunda yer soran veliye ne dediniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #sömestr #atölye",
-      "durum": "video-bekliyor",
+      "durum": "beklemede",
       "flow": "F3",
       "seslendirme": {
         "ses": "Kore",
@@ -1251,7 +1259,11 @@
         "metin": "Sömestr kaydı soruluyor, yer kaldı mı? Sınıfın doluluğu ekranda. On gün ücretsiz deneyin."
       },
       "konu": "Flow Reel F3 – Sömestr kaydı: yer kaldı mı?",
-      "numara": 16
+      "numara": 16,
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2026-12-31_Per_Reel-Flow-F3_Somestr-kaydi.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2026-12-31_Per_Reel-Flow-F3_Somestr-kaydi_kapak.jpg"
     },
     {
       "id": "2026-12-31-hikaye-2",
@@ -1322,7 +1334,7 @@
       "saat": "18:30",
       "tur": "REELS",
       "aciklama": "Tatil günü: içeride kaç çocuk var? 🎈\n\nKapı açıldı, aileler arka arkaya geliyor. Saymaya kalksanız işin içinden çıkamazsınız.\nDigiPark'ta ana ekranda İçeride ve Kapasite kartları anlık yazar. Kapasiteyi siz belirlersiniz; dolmaya yaklaşınca ekran uyarır.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen tatil gününde içeride en fazla kaç çocuk vardı? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #kapasite #tatil",
-      "durum": "video-bekliyor",
+      "durum": "beklemede",
       "flow": "F4",
       "seslendirme": {
         "ses": "Charon",
@@ -1330,7 +1342,11 @@
         "metin": "Tatil günü içeride kaç çocuk var? Kapasite kartı tek bakışta söyler. On gün ücretsiz deneyin."
       },
       "konu": "Flow Reel F4 – Tatil günü: içeride kaç çocuk var?",
-      "numara": 21
+      "numara": 21,
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-01_Cum_Reel-Flow-F4_Tatil-gunu-kapasite.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2027-01-01_Cum_Reel-Flow-F4_Tatil-gunu-kapasite_kapak.jpg"
     },
     {
       "id": "2027-01-01-hikaye-2",
@@ -1386,7 +1402,7 @@
       "saat": "18:30",
       "tur": "REELS",
       "aciklama": "Parti bitti, kalan ödeme ne kadardı? 🎉\n\nBalonlar toplanıyor, veli teşekkür ediyor; siz kaporayı hatırlamaya çalışıyorsunuz.\nDigiPark'ta her rezervasyonda kapora, kalan tutar, kişi sayısı ve özel istekler tek kayıtta. Ödemeyi alın, kayıt kapansın.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nEn son bir doğum günü partisinde kalan ödemeyi ne zaman aldınız, partiden önce mi sonra mı? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #doğumgünüpartisi #rezervasyon",
-      "durum": "video-bekliyor",
+      "durum": "beklemede",
       "flow": "F5",
       "seslendirme": {
         "ses": "Kore",
@@ -1394,7 +1410,11 @@
         "metin": "Parti bitti, kalan ödeme hazır mı? Kapora ve kalan tutar kayıtta yazar. On gün ücretsiz deneyin."
       },
       "konu": "Flow Reel F5 – Parti bitti: kalan ödeme",
-      "numara": 25
+      "numara": 25,
+      "dosyalar": [
+        "2026-12-28_2027-01-03/2027-01-02_Cmt_Reel-Flow-F5_Parti-kalan-odeme.mp4"
+      ],
+      "kapak": "2026-12-28_2027-01-03/2027-01-02_Cmt_Reel-Flow-F5_Parti-kalan-odeme_kapak.jpg"
     },
     {
       "id": "2027-01-03-hikaye-1",

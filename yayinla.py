@@ -128,7 +128,18 @@ def konteyner_hazirla(o):
         p = dict(media_type="REELS", caption=aciklama, share_to_feed="true")
         if o.get("kapak"):
             p["cover_url"] = medya_url(o["kapak"])
-        cid = video_yukle(dosyalar[0], **p)
+        # Instagram AI etiketi ("AI bilgisi"): gerçekçi AI seslendirme / Flow videosu olan
+        # Reels için zorunlu (Meta, Aralık 2026). Öğede "ai_etiketi": false ile kapatılabilir.
+        if o.get("ai_etiketi", True):
+            p["is_ai_generated"] = "true"
+        try:
+            cid = video_yukle(dosyalar[0], **p)
+        except Exception as e:
+            if "is_ai_generated" not in str(e) or "is_ai_generated" not in p:
+                raise
+            log("   UYARI: is_ai_generated kabul edilmedi, etiketsiz yükleniyor: " + str(e)[:200])
+            p.pop("is_ai_generated")
+            cid = video_yukle(dosyalar[0], **p)
     elif tur == "STORIES":
         if dosyalar[0].lower().endswith(".mp4"):
             cid = video_yukle(dosyalar[0], media_type="STORIES")

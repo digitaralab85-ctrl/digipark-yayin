@@ -1005,11 +1005,10 @@
         "2026-12-28_2027-01-03/2026-12-28_hikaye_1_yeni-ozellik.jpg"
       ],
       "aciklama": "",
-      "durum": "hata",
+      "durum": "onayli",
       "konu": "Hikâye · 🆕 Yeni özellik – Ödemeler üç ayrı listede (karusel ön tanıtım)",
       "one_cikan": "Yenilikler",
-      "numara": 1,
-      "hata": "POST https://graph.facebook.com/17841427411234315/media_publish -> HTTP 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"18.134.558.299.913.708 kodlu medya bulunamıyor.\",\"error_user_title\":\"Medya Bulunamadı\",\"fbtrace_id\":\"A2SPxw-Ivodgm8AwyVTs_5A\"}}"
+      "numara": 1
     },
     {
       "id": "2026-12-28-karusel",

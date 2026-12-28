@@ -105,7 +105,14 @@ def yayinla(o, deneme_sayisi=3):
             time.sleep(30)
     else:
         raise OnceHata(str(son))
-    mid = graph("POST", f"{IG_ID}/media_publish", creation_id=cid)["id"]
+    try:
+        mid = graph("POST", f"{IG_ID}/media_publish", creation_id=cid)["id"]
+    except Exception as e:
+        # 2207006 = "medya bulunamadı": Instagram konteyneri yayınlamadı, hiçbir şey paylaşılmadı.
+        # Bu durumda yeni konteynerle tekrar denemek güvenli (çift yayın olmaz).
+        if "2207006" in str(e):
+            raise OnceHata(str(e))
+        raise
     try:
         link = graph("GET", mid, fields="permalink").get("permalink", "")
     except Exception:

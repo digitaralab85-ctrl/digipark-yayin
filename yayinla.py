@@ -114,7 +114,10 @@ def yayinla(o, deneme_sayisi=3):
             raise OnceHata(str(e))
         raise
     try:
-        link = graph("GET", mid, fields="permalink").get("permalink", "")
+        bilgi = graph("GET", mid, fields="permalink,is_ai_generated")
+        link = bilgi.get("permalink", "")
+        if "is_ai_generated" in bilgi:
+            log(f"   AI etiketi: {bilgi['is_ai_generated']}")
     except Exception:
         link = ""
     return mid, link

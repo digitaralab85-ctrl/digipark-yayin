@@ -1296,7 +1296,7 @@
       "saat": "18:30",
       "tur": "REELS",
       "aciklama": "\"Sömestr kursunda yer var mı?\" ❄️\n\nVeli masada bekliyor; siz kayıt kâğıtlarını sayıyorsunuz.\nDigiPark'ta her sınıfın doluluğu listede yazar: 5/8 ise üç yer var. Yeni öğrenciyi kaydedin, veli bilgisi ve ödeme planı aynı kayıtta dursun.\n\n🎁 10 gün ücretsiz deneyin, kurulumu birlikte yapıyoruz.\n👉 Profildeki WhatsApp butonuna dokunun.\n👉 Demo ve bilgi için yoruma DEMO yazın, DM'den gönderelim.\n\nGeçen sömestrde bir atölye dolduğunda yer soran veliye ne dediniz? Yorumlara yazın 👇\n\n#oyunparkı #softplay #çocukkafe #sömestr #atölye",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "flow": "F3",
       "seslendirme": {
         "ses": "Kore",
@@ -1310,7 +1310,10 @@
       ],
       "kapak": "2026-12-28_2027-01-03/2026-12-31_Per_Reel-Flow-F3_Somestr-kaydi_kapak.jpg",
       "deneme": 1,
-      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18135193933913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18135193933913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "medya_id": "18427976959086017",
+      "link": "https://www.instagram.com/reel/DhnlQsrlxnD/",
+      "yayin_zamani": "2026-12-31 18:47"
     },
     {
       "id": "2026-12-31-hikaye-2",

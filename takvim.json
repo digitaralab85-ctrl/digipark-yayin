@@ -1308,7 +1308,9 @@
       "dosyalar": [
         "2026-12-28_2027-01-03/2026-12-31_Per_Reel-Flow-F3_Somestr-kaydi_sesli.mp4"
       ],
-      "kapak": "2026-12-28_2027-01-03/2026-12-31_Per_Reel-Flow-F3_Somestr-kaydi_kapak.jpg"
+      "kapak": "2026-12-28_2027-01-03/2026-12-31_Per_Reel-Flow-F3_Somestr-kaydi_kapak.jpg",
+      "deneme": 1,
+      "hata": "POST https://rupload.facebook.com/ig-api-upload/v27.0/18135193933913708 -> HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
     },
     {
       "id": "2026-12-31-hikaye-2",

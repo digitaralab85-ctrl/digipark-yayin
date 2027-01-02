@@ -1439,10 +1439,13 @@
         "2026-12-28_2027-01-03/2027-01-02_hikaye_1_biliyor-muydunuz.jpg"
       ],
       "aciklama": "",
-      "durum": "onayli",
+      "durum": "yayinlandi",
       "konu": "Hikâye · Biliyor muydunuz? – Öğrenciyi başka sınıfa taşıyın",
       "one_cikan": "Atölye",
-      "numara": 23
+      "numara": 23,
+      "medya_id": "18140344237687178",
+      "link": "https://www.instagram.com/stories/digipark_app/4065535882442031464",
+      "yayin_zamani": "2027-01-02 09:01"
     },
     {
       "id": "2027-01-02-reel",
